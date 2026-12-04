@@ -375,7 +375,7 @@
 84Lrme,hash,"{count, plural, one {Retry Download} other {Retry Downloads}}","{count, plural, other {重试下载}}","{count, plural, other {重试下载}}",官方,
 87Syri,hash,Remove,移除,移除,官方,
 87vT4R,hash,Ref Frames,参考帧,参考帧,官方,
-89KmR6,hash,{value} dB,,{value} dB,补译,保留原文：品牌名 / 单位串
+89KmR6,hash,{value} dB,,{value} 分贝,补译,已注入：单位译为中文
 89M9NB,hash,Downloads,下载,下载,官方,
 8Cqwzc,hash,Dolby Audio,杜比音频,杜比音频,官方,
 8Ezvvj,hash,Stop Playback,停止播放,停止播放,官方,
@@ -1179,7 +1179,7 @@ QTPuUN,hash,No recordings scheduled.,没有已安排的录制。,没有已安排
 QTyJgs,hash,Pause,暂停,暂停,官方,
 QWJS8s,hash,Download Options,下载选项,下载选项,官方,
 QYLdZH,hash,Transcode Failed,转码失败,转码失败,官方,
-Qb0Cy/,hash,{value} LUFS,,{value} LUFS,补译,保留原文：品牌名 / 单位串
+Qb0Cy/,hash,{value} LUFS,,{value} LUFS,补译,保留原文：国际单位符号无中文短形式
 QbSsKp,hash,Download Errors,下载错误,下载错误,官方,
 Qbka4K,hash,None,无,无,官方,
 Qea6+x,hash,"Left and right change it by 500 milliseconds, up and down by 50. Select finishes, holding select resets it.",左键和右键以 500 毫秒为单位调整，上键和下键以 50 毫秒为单位调整。按选择键完成，长按选择键重置。,左键和右键以 500 毫秒为单位调整，上键和下键以 50 毫秒为单位调整。按选择键完成，长按选择键重置。,官方,
@@ -1374,7 +1374,7 @@ UOl7RS,hash,"{hasTitle, select, true {Join the Watch Together session for {title
 UP3CJr,hash,"{count, plural, one{Server} other{Servers}}","{count, plural, other {服务器}}","{count, plural, other {服务器}}",官方,
 UT7/L1,hash,Review,评价,影评,语言包,按本仓库术语表替换官方译法
 UTAyZw,hash,Backing Up Database,正在备份数据库,正在备份数据库,官方,
-UVhM3W,hash,{value} kHz,,{value} kHz,补译,保留原文：品牌名 / 单位串
+UVhM3W,hash,{value} kHz,,{value} 千赫兹,补译,已注入：单位译为中文
 UYXgj0,hash,Duration,时长,时长,官方,
 UZnd5A,hash,Off,关闭,关,语言包,按本仓库术语表替换官方译法
 UdoF7Y,hash,Something went wrong. Try again later.,出错了。请稍后重试。,出错了。请稍后重试。,官方,
@@ -1756,7 +1756,7 @@ eIRF3L,hash,Medium,中,中等,语言包,按本仓库术语表替换官方译法
 eJXVss,hash,Servers,服务器,服务器,官方,
 eKyE0r,hash,Add to Favorites,添加到收藏,添加到收藏,官方,
 eSU2wQ,hash,Delete Data from Plex,从 Plex 删除数据,从 Plex 删除数据,官方,
-eSqUJk,hash,{value} LU,,{value} LU,补译,保留原文：品牌名 / 单位串
+eSqUJk,hash,{value} LU,,{value} LU,补译,保留原文：国际单位符号无中文短形式
 eTPCM6,hash,Transcoding,转码,转码,官方,
 eUiZvg,hash,enter this code,输入此代码,输入此代码,官方,
 eVFzMh,hash,Copied to clipboard!,已复制到剪贴板！,已复制到剪贴板！,官方,
