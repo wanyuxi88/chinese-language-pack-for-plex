@@ -36,7 +36,7 @@
 //S7xP,hash,Disabled,已停用,已禁用,语言包,按本仓库术语表替换官方译法
 //Xfpw,hash,Testing,测试,测试,官方,
 /0bIIu,hash,Watchlist,待看清单,关注列表,语言包,按本仓库术语表替换官方译法
-/0qnTg,hash,Channels,,声道数,补译,官方中文缺失，本次补译（无法写入 APK，仅记录）
+/0qnTg,hash,Channels,,声道数,补译,已注入：改 defaultMessage（跨语言生效）
 /0v23S,hash,Subtitle Problem,字幕问题,字幕问题,官方,
 /4zFgL,hash,(英文缺失),无法发送报告，请稍后再试。,无法发送报告，请稍后再试。,官方,
 /6749t,hash,On Demand,点播,点播,官方,
@@ -50,7 +50,7 @@
 /Feskv,hash,General Experience,常规体验,常规体验,官方,
 /KRnch,hash,Resume,继续播放,继续,语言包,按本仓库术语表替换官方译法
 /L0pLD,hash,(英文缺失),选择你想在电影和剧集页面上看到哪些评分和评价。你仍可能在动态源中看到其他 Plex 账号的评价。,选择你想在电影和剧集页面上看到哪些评分和评价。你仍可能在动态源中看到其他 Plex 账号的评价。,官方,
-/OfW6G,hash,Loudness,,响度,补译,官方中文缺失，本次补译（无法写入 APK，仅记录）
+/OfW6G,hash,Loudness,,响度,补译,已注入：改 defaultMessage（跨语言生效）
 /OmtEM,hash,"Bigger, Bolder Artwork",更大、更醒目的艺术图,更大、更醒目的艺术图,官方,
 /QU1iw,hash,Send,发送,发送,官方,
 /RFXkr,hash,Versions,版本,版本,官方,
@@ -167,7 +167,7 @@
 2eesIQ,hash,Cancel All,全部取消,全部取消,官方,
 2hJ0/6,hash,Leave Session,离开会话,离开会话,官方,
 2i+cbm,hash,Nothing to see here.,这里什么也没有。,这里什么也没有。,官方,
-2iSpxp,hash,Album Gain,,专辑增益,补译,官方中文缺失，本次补译（无法写入 APK，仅记录）
+2iSpxp,hash,Album Gain,,专辑增益,补译,已注入：改 defaultMessage（跨语言生效）
 2oq7hg,hash,"Allow {count, plural, one {# rating} other {# ratings}}.","{count, plural, other {允许 # 个分级}}。","{count, plural, other {允许 # 个分级}}。",官方,
 2pG5Hg,hash,Logs available at: {serverURL},日志可在以下位置查看：{serverURL},日志可在以下位置查看：{serverURL},官方,
 2r/ihS,hash,Report code: {reportCode},报告代码：{reportCode},报告代码：{reportCode},官方,
@@ -236,7 +236,7 @@
 4UJS5D,hash,Looking for dedicated Music and Photos apps?,想要专用的音乐和照片应用？,想要专用的音乐和照片应用？,官方,
 4a+yKf,hash,Info,信息,信息,官方,
 4ctXSk,hash,Hide Spoilers,隐藏剧透,隐藏剧透,官方,
-4ejFkG,hash,Track Gain,,曲目增益,补译,官方中文缺失，本次补译（无法写入 APK，仅记录）
+4ejFkG,hash,Track Gain,,曲目增益,补译,已注入：改 defaultMessage（跨语言生效）
 4iqQJp,hash,"Enabling Live TV for this account requires access to a library. Enabling DVR will show all scheduled recordings, but this user will only be able to manage their own recordings.",为此账户启用电视直播需要有权访问某个媒体库。启用 DVR 后会显示所有已安排的录制，但此用户只能管理自己的录制。,为此账号启用直播电视需要先授予资料库访问权限。启用数字录像机后会显示所有已安排的录制，但此账号只能管理自己的录制。,语言包,按本仓库术语表替换官方译法
 4nd1ln,hash,Server is Offline,服务器已离线,服务器已离线,官方,
 4pPi1T,hash,Nothing to see here.,这里什么也没有。,这里什么也没有。,官方,
@@ -259,7 +259,7 @@
 5F+WqC,hash,Parents Need To Know,家长须知,家长须知,官方,
 5KvSZA,hash,Close the player,关闭播放器,关闭播放器,官方,
 5Lillh,hash,No libraries available.,没有可用的媒体库。,没有可用的媒体库。,官方,
-5MiRAA,hash,UltraBlur,,UltraBlur,补译,官方中文缺失，本次补译（无法写入 APK，仅记录）
+5MiRAA,hash,UltraBlur,,UltraBlur,补译,保留原文：品牌名 / 单位串
 5N2wNa,hash,"{rating, plural, one {# Star Rating} other {# Star Rating}}","{rating, plural, other {# 星评级}}","{rating, plural, other {# 星评级}}",官方,
 5Rt0ol,hash,Loudness Leveling,响度均衡,响度均衡,官方,
 5Txr/2,hash,Movies,电影,电影,官方,
@@ -375,7 +375,7 @@
 84Lrme,hash,"{count, plural, one {Retry Download} other {Retry Downloads}}","{count, plural, other {重试下载}}","{count, plural, other {重试下载}}",官方,
 87Syri,hash,Remove,移除,移除,官方,
 87vT4R,hash,Ref Frames,参考帧,参考帧,官方,
-89KmR6,hash,{value} dB,,{value} dB,补译,官方中文缺失，本次补译（无法写入 APK，仅记录）
+89KmR6,hash,{value} dB,,{value} dB,补译,保留原文：品牌名 / 单位串
 89M9NB,hash,Downloads,下载,下载,官方,
 8Cqwzc,hash,Dolby Audio,杜比音频,杜比音频,官方,
 8Ezvvj,hash,Stop Playback,停止播放,停止播放,官方,
@@ -502,7 +502,7 @@ BMOvle,hash,Wi-Fi Quality,Wi-Fi 质量,Wi-Fi 质量,官方,
 BPP6Mr,hash,Terms of Service,服务条款,服务条款,官方,
 BTB6Oz,hash,Add,添加,添加,官方,
 BUPgYL,hash,These permissions and restrictions apply to all your servers and all libraries the user has access to.,这些权限和限制适用于你的所有服务器，以及该用户可访问的所有媒体库。,这些权限和限制适用于你的所有服务器，以及该用户可访问的所有媒体库。,官方,
-BVc0A5,hash,Show cover art,,显示封面图,补译,官方中文缺失，本次补译（无法写入 APK，仅记录）
+BVc0A5,hash,Show cover art,,显示封面图,补译,已注入：改 defaultMessage（跨语言生效）
 BVtcO6,hash,Filter by User,按用户筛选,按用户筛选,官方,
 BVzWYR,hash,Your Rating,你的评分,您的评分,语言包,按本仓库术语表替换官方译法
 BWEW8r,hash,Are you sure you want to delete this saved recording?,确定要删除这条已保存的录制内容吗？,确定要删除这条已保存的录制内容吗？,官方,
@@ -763,7 +763,7 @@ GTyw0p,hash,High,高,高,官方,
 GUK0Zl,hash,Audio,音频,音频,官方,
 GULhaS,hash,Subtitle Size,字幕大小,字幕大小,官方,
 GVrTDt,hash,Server is Outdated,服务器版本过旧,服务器版本过旧,官方,
-GW+lUV,hash,Channel Layout,,声道布局,补译,官方中文缺失，本次补译（无法写入 APK，仅记录）
+GW+lUV,hash,Channel Layout,,声道布局,补译,已注入：改 defaultMessage（跨语言生效）
 Ga95v+,hash,Video Stream,视频流,视频流,官方,
 Gct32F,hash,"This video is split into multiple parts, which requires Plex Media Server {minimumServerVersion} or newer. Update your server to play it.",此视频被分成多个部分，需要 Plex Media Server {minimumServerVersion} 或更高版本。请更新服务器后播放。,此视频被分成多个部分，需要 Plex Media Server {minimumServerVersion} 或更高版本。请更新服务器后播放。,官方,
 GdIJg2,hash,Boost the dialog of the selected audio stream.,增强所选音频流的对白音量。,增强所选音频流的对白音量。,官方,
@@ -771,7 +771,7 @@ GdNBU6,hash,Conversions,转换,转换,官方,
 Generic shuffle action label,semantic,Shuffle,随机播放,随机播放,官方,
 Genre search result label,semantic,Genre,类型,类型,官方,
 Gg0lR0,hash,Are you sure you want to delete the managed account {username}?{break}{break}This process can not be undone.,确定要删除受管账户 {username} 吗？{break}{break}此操作无法撤销。,确定要删除受管账户 {username} 吗？{break}{break}此操作无法撤销。,官方,
-Gjr6f6,hash,Fit,,适应,补译,官方中文缺失，本次补译（无法写入 APK，仅记录）
+Gjr6f6,hash,Fit,,适应,补译,已注入：改 defaultMessage（跨语言生效）
 Gn2Q/L,hash,Double tap to change the category,双击以更改类别,双击以更改类别,官方,
 Gn9K7n,hash,Automatic,自动,自动,官方,
 Go to Album action label,semantic,Go to {albumName},前往 {albumName},前往 {albumName},官方,
@@ -935,7 +935,7 @@ LLfnva,hash,Favorite libraries are synced across your devices.,收藏的媒体�
 LOu3zL,hash,Minimize the player,最小化播放器,最小化播放器,官方,
 LP80h/,hash,Remove Profile Image,移除个人资料头像,移除个人资料头像,官方,
 LSHcFd,hash,On,开启,开,语言包,按本仓库术语表替换官方译法
-LSIEBv,hash,Timed,,定时,补译,官方中文缺失，本次补译（无法写入 APK，仅记录）
+LSIEBv,hash,Timed,,定时,补译,已注入：改 defaultMessage（跨语言生效）
 LTq7VJ,hash,"{successCount, plural, one {One download queued} other {# downloads queued}}","{successCount, plural, other {已将 # 项下载加入队列}}","{successCount, plural, other {已将 # 项下载加入队列}}",官方,
 LTu1Or,hash,Sort Title,排序标题,排序标题,官方,
 LW2xVc,hash,No Photos,没有照片,暂无照片,语言包,按本仓库术语表替换官方译法
@@ -1136,7 +1136,7 @@ Personal Media Remove From List action label,semantic,Remove from {listTitle},�
 Personal Media Remove From List confirmation label,semantic,Remove from {listTitle},从 {listTitle} 中移除,从 {listTitle} 中移除,官方,
 Personal Media Remove From List confirmation message,semantic,{title} will be removed from {listTitle}.,{title} 将从 {listTitle} 中移除。,{title} 将从 {listTitle} 中移除。,官方,
 Photo album add to playlist action label,semantic,Add to Playlist,添加到播放列表,添加到播放列表,官方,
-Photos search pivot label,semantic,Photos,,照片,补译,官方中文缺失，本次补译（无法写入 APK，仅记录）
+Photos search pivot label,semantic,Photos,,照片,补译,已注入：改 defaultMessage（跨语言生效）
 PjIekg,hash,Browse,浏览,浏览,官方,
 Play Album Radio action label,semantic,Play Album Radio,播放专辑电台,播放专辑电台,官方,
 Play Artist Radio action label,semantic,Play Artist Radio,播放艺人电台,播放艺人电台,官方,
@@ -1179,7 +1179,7 @@ QTPuUN,hash,No recordings scheduled.,没有已安排的录制。,没有已安排
 QTyJgs,hash,Pause,暂停,暂停,官方,
 QWJS8s,hash,Download Options,下载选项,下载选项,官方,
 QYLdZH,hash,Transcode Failed,转码失败,转码失败,官方,
-Qb0Cy/,hash,{value} LUFS,,{value} LUFS,补译,官方中文缺失，本次补译（无法写入 APK，仅记录）
+Qb0Cy/,hash,{value} LUFS,,{value} LUFS,补译,保留原文：品牌名 / 单位串
 QbSsKp,hash,Download Errors,下载错误,下载错误,官方,
 Qbka4K,hash,None,无,无,官方,
 Qea6+x,hash,"Left and right change it by 500 milliseconds, up and down by 50. Select finishes, holding select resets it.",左键和右键以 500 毫秒为单位调整，上键和下键以 50 毫秒为单位调整。按选择键完成，长按选择键重置。,左键和右键以 500 毫秒为单位调整，上键和下键以 50 毫秒为单位调整。按选择键完成，长按选择键重置。,官方,
@@ -1374,7 +1374,7 @@ UOl7RS,hash,"{hasTitle, select, true {Join the Watch Together session for {title
 UP3CJr,hash,"{count, plural, one{Server} other{Servers}}","{count, plural, other {服务器}}","{count, plural, other {服务器}}",官方,
 UT7/L1,hash,Review,评价,影评,语言包,按本仓库术语表替换官方译法
 UTAyZw,hash,Backing Up Database,正在备份数据库,正在备份数据库,官方,
-UVhM3W,hash,{value} kHz,,{value} kHz,补译,官方中文缺失，本次补译（无法写入 APK，仅记录）
+UVhM3W,hash,{value} kHz,,{value} kHz,补译,保留原文：品牌名 / 单位串
 UYXgj0,hash,Duration,时长,时长,官方,
 UZnd5A,hash,Off,关闭,关,语言包,按本仓库术语表替换官方译法
 UdoF7Y,hash,Something went wrong. Try again later.,出错了。请稍后重试。,出错了。请稍后重试。,官方,
@@ -1638,7 +1638,7 @@ aqzP4W,hash,HDMI,HDMI,HDMI,官方,
 as8D9c,hash,(英文缺失),在 Plex 上添加好友，查看他们在观看、评分和评价什么。,在 Plex 上添加好友，查看他们在观看、评分和评价什么。,官方,
 asVYB/,hash,Passthrough Encodings,直通编码,直通编码,官方,
 avO8OJ,hash,Find out more about Plex at {url},访问 {url} 了解更多关于 Plex 的信息,访问 {url} 了解更多关于 Plex 的信息,官方,
-b+koXx,hash,Loudness Range,,响度范围,补译,官方中文缺失，本次补译（无法写入 APK，仅记录）
+b+koXx,hash,Loudness Range,,响度范围,补译,已注入：改 defaultMessage（跨语言生效）
 b3UJfv,hash,Remove from Plex Home,从 Plex Home 中移除,从 Plex 家庭中移除,语言包,按本仓库术语表替换官方译法
 b4ZGpl,hash,Soundtrack,原声带,原声带,官方,
 b5NFtH,hash,{codec} {rate} kHz,{codec} {rate} kHz,{codec} {rate} kHz,官方,
@@ -1756,7 +1756,7 @@ eIRF3L,hash,Medium,中,中等,语言包,按本仓库术语表替换官方译法
 eJXVss,hash,Servers,服务器,服务器,官方,
 eKyE0r,hash,Add to Favorites,添加到收藏,添加到收藏,官方,
 eSU2wQ,hash,Delete Data from Plex,从 Plex 删除数据,从 Plex 删除数据,官方,
-eSqUJk,hash,{value} LU,,{value} LU,补译,官方中文缺失，本次补译（无法写入 APK，仅记录）
+eSqUJk,hash,{value} LU,,{value} LU,补译,保留原文：品牌名 / 单位串
 eTPCM6,hash,Transcoding,转码,转码,官方,
 eUiZvg,hash,enter this code,输入此代码,输入此代码,官方,
 eVFzMh,hash,Copied to clipboard!,已复制到剪贴板！,已复制到剪贴板！,官方,
@@ -1833,7 +1833,7 @@ gpwyDe,hash,kbps,kbps,kbps,官方,
 gqs5S8,hash,Music,音乐,音乐,官方,
 graWNF,hash,Choose From Library,从媒体库选择,从媒体库选择,官方,
 gt8niH,hash,Set PIN,设置 PIN 码,设置 PIN 码,官方,
-gtK8Iq,hash,Cover art,,封面图,补译,官方中文缺失，本次补译（无法写入 APK，仅记录）
+gtK8Iq,hash,Cover art,,封面图,补译,已注入：改 defaultMessage（跨语言生效）
 gtxnIB,hash,Subtitles,字幕,字幕,官方,
 guSrHz,hash,Shuffle on,随机播放已开启,随机播放已开启,官方,
 gvKDFk,hash,Jump to Category,跳转到分类,跳转到分类,官方,
@@ -2161,7 +2161,7 @@ qQFNiq,hash,Pause GIF,暂停 GIF,暂停 GIF,官方,
 qQcFtT,hash,Terms of Service,服务条款,服务条款,官方,
 qZL5xS,hash,hours,小时,小时,官方,
 qbknXX,hash,Fixed,固定,固定,官方,
-qeKI/s,hash,Display,,显示,补译,官方中文缺失，本次补译（无法写入 APK，仅记录）
+qeKI/s,hash,Display,,显示,补译,已注入：改 defaultMessage（跨语言生效）
 qeSzTc,hash,Nothing to see here,这里什么都没有,暂无内容,语言包,按本仓库术语表替换官方译法
 qeimMD,hash,Delete All,全部删除,全部删除,官方,
 qgRpEz,hash,Skip Sign Up,跳过注册,跳过注册,官方,
@@ -2291,13 +2291,13 @@ v05Ixm,hash,Managed Account,受管账户,托管账号,语言包,按本仓库术�
 v3FTjk,hash,Restrictions,限制,限制,官方,
 v4bVgD,hash,"Add ""{tag}""",添加“{tag}”,添加“{tag}”,官方,
 v59f9Q,hash,Edit Metadata,编辑元数据,编辑元数据,官方,
-v7DIx6,hash,Album Loudness Range,,专辑响度范围,补译,官方中文缺失，本次补译（无法写入 APK，仅记录）
+v7DIx6,hash,Album Loudness Range,,专辑响度范围,补译,已注入：改 defaultMessage（跨语言生效）
 vA+ZRR,hash,Your Review,你的评价,您的影评,语言包,按本仓库术语表替换官方译法
 vCvo4z,hash,Allow Downloads,允许下载,允许下载,官方,
 vEb63s,hash,Light Yellow,浅黄色,浅黄色,官方,
 vIJiJK,hash,Go Home,返回首页,返回主页,语言包,按本仓库术语表替换官方译法
 vJFXaq,hash,(英文缺失),无法接受邀请。请重试。,无法接受邀请。请重试。,官方,
-vK4XJW,hash,Lyrics Streams,,歌词流,补译,官方中文缺失，本次补译（无法写入 APK，仅记录）
+vK4XJW,hash,Lyrics Streams,,歌词流,补译,已注入：改 defaultMessage（跨语言生效）
 vRNGU0,hash,Recent,最近,最近,官方,
 vS6KRe,hash,Chapter Markers,章节标记,章节标记,官方,
 vSqQkY,hash,Offline,离线,离线,官方,
@@ -2357,7 +2357,7 @@ xAIGKv,hash,"Browse top-rated and most watchlisted titles, and see where to watc
 xE3Kvj,hash,Username,用户名,用户名,官方,
 xI+e+D,hash,15 seconds,15 秒,15 秒,官方,
 xKiXnj,hash,After 2 Hours,2 小时后,2 小时后,官方,
-xKpV4g,hash,Fill,,填充,补译,官方中文缺失，本次补译（无法写入 APK，仅记录）
+xKpV4g,hash,Fill,,填充,补译,已注入：改 defaultMessage（跨语言生效）
 xMwBZP,hash,An error has occurred. Please try again later.,出错了。请稍后再试。,出错了。请稍后再试。,官方,
 xQBhOB,hash,Favorite,收藏,收藏,官方,
 xQuAGA,hash,Album Type,专辑类型,专辑类型,官方,
@@ -2427,7 +2427,7 @@ zUTscH,hash,Create a watchlist to keep everything you want to watch in one place
 zXkz8C,hash,Couldn’t share the photo,无法分享照片,无法分享照片,官方,
 zYOOVT,hash,Favorite {title} on {server},在 {server} 上收藏 {title},在 {server} 上收藏 {title},官方,
 zZH4BC,hash,Current PIN,当前 PIN 码,当前 PIN 码,官方,
-zZWjHx,hash,Sample Rate,,采样率,补译,官方中文缺失，本次补译（无法写入 APK，仅记录）
+zZWjHx,hash,Sample Rate,,采样率,补译,已注入：改 defaultMessage（跨语言生效）
 zbSCbc,hash,Seeking and Remote,快进快退与遥控器,快进快退与遥控器,官方,
 zkFGwv,hash,No Results,无结果,暂无结果,语言包,按本仓库术语表替换官方译法
 zmrd4v,hash,Stop Playback,停止播放,停止播放,官方,
