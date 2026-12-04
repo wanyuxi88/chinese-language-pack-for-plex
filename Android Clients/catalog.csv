@@ -532,7 +532,7 @@ Bvc/gn,hash,"Blend tracks that do not belong together, like a shuffle or a playl
 BwQ3lW,hash,Loudness Waveform,响度波形,响度波形,官方,
 Byl3qY,hash,Create a watchlist to keep track of everything you want to watch.,创建待看清单，记录你想观看的所有内容。,创建待看清单，记录你想观看的所有内容。,官方,
 C/Fi1T,hash,Passout Protection,睡着保护,睡着保护,官方,
-C1NE0K,hash,Boost Dialog,增强对白,增强对白,官方,
+C1NE0K,hash,Boost Dialog,增强对白,对白增强,官方,名词化标签（原「增强对白」）
 C1tos7,hash,Stop in 30 Minutes,30 分钟后停止,30 分钟后停止,官方,
 C7Qz2r,hash,Open Picture in Picture,打开画中画,打开画中画,官方,
 C7fDs6,hash,"No risk, all reward.",零风险，满满收获。,零风险，满满收获。,官方,
@@ -2091,7 +2091,7 @@ obqReK,hash,Close,关闭,关闭,官方,
 oe62Ov,hash,Search Settings,搜索设置,搜索设置,官方,
 oiFyPL,hash,Explore lists from the Plex community and discover something new.,浏览 Plex 社区的片单，发现新惊喜。,浏览 Plex 社区的片单，发现新惊喜。,官方,
 okStkF,hash,The app closed while playing {title}. Send a report?,播放 {title} 时应用意外关闭。要发送报告吗？,播放 {title} 时应用意外关闭。要发送报告吗？,官方,
-olOFCF,hash,Normalize Loudness,标准化响度,标准化响度,官方,
+olOFCF,hash,Normalize Loudness,标准化响度,响度标准化,官方,名词化标签（原「标准化响度」）
 olRKXL,hash,Back from {title},从 {title} 返回,从 {title} 返回,官方,
 olthdL,hash,"Find movies, shows, and cast",查找电影、剧集和演员,查找电影、剧集和演员,官方,
 omGWOX,hash,{count} Downloaded,已下载 {count} 项,已下载 {count} 项,官方,
