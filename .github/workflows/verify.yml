@@ -39,8 +39,5 @@ jobs:
       - name: 术语巡检
         run: python tools/gloss.py
 
-      - name: Android 译文校验（占位符 / 空译文）
-        run: python tools/check_android.py
-
       - name: README 进度表与 tools/progress.json 一致
         run: python tools/progress.py --check

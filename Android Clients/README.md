@@ -6,16 +6,17 @@ Plex Android 客户端（`com.plexapp.android`）界面的简体中文译文，�
 - 条目数：**2439**
 - 最后更新：2026-12-05
 
-## 这个目录里的文件
+## 文件
 
 | 文件 | 说明 |
 |---|---|
 | `zh.json` | 标准译文文件，`消息 ID → 中文`，可直接作为 formatjs 的 `messages` 使用 |
-| `catalog.csv` | 人工对照表：ID、英文原文、官方中文、本包译文、来源、备注 |
+| `catalog.csv` | 人工对照表：ID、键类型、英文原文、官方中文、本包译文、来源、备注 |
+| [`METHODOLOGY.md`](METHODOLOGY.md) | **完整方法论**：翻译规范、条目分类规则、字节码提取与注入的硬约束、校验清单、升级流程 |
 
 ## 为什么和 Web 端格式不一样
 
-Android 端的文案**不在 Android 资源表里**（`resources.arsc` 那 626 条全是 AppCompat / RN / Glide 的库存文案），而是编译进 Hermes 字节码 `assets/index.android.bundle` 的 react-intl 消息目录，共两套：
+Android 端的文案**不在 Android 资源表里**，而是编译进 Hermes 字节码 `assets/index.android.bundle` 的 react-intl 消息目录，共两套键：
 
 | 键形式 | 数量 | 示例 | 来源 |
 |---|---|---|---|
@@ -24,50 +25,47 @@ Android 端的文案**不在 Android 资源表里**（`resources.arsc` 那 626 �
 
 两套都放在同一个 `zh.json` 里，键不冲突。
 
+**因此 Android 端无法通过替换文件生效** —— `assets/` 里没有任何语言包文件，原生 `resources.arsc` 的 505 条字符串全是 AppCompat / Cast SDK / Material 的库存文案。译文必须注入字节码，分发时给的是重打包的 APK。原因与验证方法见 [`METHODOLOGY.md` §1](METHODOLOGY.md)。
+
 ## 与官方中文的关系
 
-Plex 官方其实**已经内置了简体中文**（2098 + 320 = 2418 条），但：
+Plex 官方**已内置简体中文**（2418 条），但：
 
 1. 译法与本仓库术语表不一致 —— 官方用「媒体库」「待看清单」「添加到 Plex Home」，术语表定为「资料库」「关注列表」「添加到 Plex 家庭」；
 2. 有 21 条新增文案官方漏译（`Album Gain`、`Channels`、`Sample Rate` 等音频技术项）。
 
-所以本文件的构成是：
+本文件的构成：
 
 | 来源 | 条数 | 说明 |
-|---|---|---|
+|---|---:|---|
 | 沿用官方 | 2182 | 与术语表不冲突，原样保留 |
-| 按术语表替换 | 222 | 主要是 `Library`/`Watchlist`/`Plex Pass` 一类 |
+| 按术语表替换 | 222 | 主要是 `Library` / `Watchlist` / `Plex Pass` 一类 |
 | 格式重排 | 12 | `E{episodeNumber}` → `第 {N} 集`、`{formattedDate} at {time}` → 去掉 `at` |
 | 本次补译 | 21 | 官方缺失的音频技术项 |
 | 冲突决议 | 2 | 两个 key 共用同一字符串对象，只能取一个译法 |
 
 ## 已知限制
 
-- `zh.json` 里的 21 条补译**无法写入 APK**：它们对应的 key 在官方中文消息对象里根本没有槽位，Hermes 的 object buffer 长度固定，追加会移动后续所有段。这些条目在客户端上仍显示英文，等 Plex 官方补翻后即可生效。
-- Android 端无法像 Web 端那样"丢个 json 文件就生效"，译文必须编译进字节码。分发时给的是重打包的 APK。
+- `zh.json` 里的 21 条补译**无法写入 APK**：它们对应的 key 在官方中文消息对象里没有槽位，Hermes 的 object buffer 长度固定，追加会移动后续所有段。这些条目在客户端上仍显示英文，等 Plex 官方补翻后即可生效。
+- 「开源许可」页的 FreeType 许可证文本被截断，用作变长译文的腾挪空间，该页显示一句中文提示。
+- 自签证书，安装前需卸载官方版，之后无法通过 Play 商店升级。
 
-## 升级到新版本时怎么更新
+## 翻译与更新
 
-```bash
-# 1. 从新版 apkm 里取出 base.apk，解出 bundle
-unzip -o plex.apkm base.apk split_config.arm64_v8a.apk split_config.zh.apk split_config.xxhdpi.apk
-unzip -o base.apk assets/index.android.bundle
+**按 [`METHODOLOGY.md`](METHODOLOGY.md) 执行。** 该文档是本目录的操作规范，包含：
 
-# 2. 用 hermes-dec 反汇编，找出新的消息目录对象（每语言一个大对象）
-pip install hermes-dec
-hbc-disassembler assets/index.android.bundle dis.hasm
+- 翻译规范（术语、语气、长度预算、ICU 占位符、标点排版、禁忌）
+- 条目分类判定顺序（冲突决议 → 补译 → 格式修正 → 术语替换 → 沿用官方）
+- 字节码提取流程（反汇编、语言对象识别、对照表生成）
+- 注入硬约束（文件长度不可变、表项位布局、子串共享、腾挪策略）
+- 三道校验清单（译文层 / 字节码层 / 安装包层）
+- 新版本升级的差集处理与三项必查
 
-# 3. 提取英文与官方中文目录，与 zh.json 比对
-#    新增的 key 补译，消失的 key 删除，改动的 key 复核
-
-# 4. 注入并重打包（见仓库外的打包文档）
-```
-
-对比脚本思路：把 `zh.json` 的键集合与新版本官方中文对象的键集合求差集，差集即"新增待译"、反向差集即"已废弃"。
+仓库不含任何构建脚本 —— 按文档规则现写现用，避免工具随版本漂移而失效。
 
 ## 术语
 
-一律遵循仓库根目录的 [`GLOSSARY.md`](../GLOSSARY.md)。本文件已按该表校对，与 Web 端保持同译：
+一律遵循仓库根目录的 [`GLOSSARY.md`](../GLOSSARY.md)。安卓端高频词对照：
 
 | 英文 | 译法 |
 |---|---|

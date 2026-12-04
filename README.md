@@ -50,6 +50,8 @@ python tools/progress.py --write # 更新进度表
 
 `.github/workflows/verify.yml` 在每次 push 和 PR 时自动跑 `check.py` 与 `gloss.py`，占位符丢失、mo 忘记编译、术语跑偏都会直接失败，不会合进主分支。
 
+Android 端**不提供脚本**：它的译文需要注入 Hermes 字节码，工具会随字节码格式变动作废。该平台的翻译规范、提取与注入方法、校验清单全部写在 [`Android Clients/METHODOLOGY.md`](Android%20Clients/METHODOLOGY.md)，按文档规则现写现用。
+
 升级到新版 Plex 后：
 
 ```bash
@@ -159,9 +161,9 @@ C:\Program Files\Plex\Plex Media Server\Resources\locale\zh_CN\LC_MESSAGES/plex.
 ```
 
 ### Plex for Android
-Android 端的界面文案不在资源文件里，而是编译进 Hermes 字节码（`assets/index.android.bundle`）的 react-intl 消息目录，因此**无法通过替换文件生效**，需要安装重打包的 APK。
+Android 端的界面文案不在资源文件里，而是编译进 Hermes 字节码（`assets/index.android.bundle`）的 react-intl 消息目录，因此**无法通过替换文件生效**，需要安装重打包的 APK（自签证书，安装前需卸载官方版）。
 
-译文本身记录在 [`Android Clients/zh.json`](Android%20Clients/README.md)，包含两套键（formatjs 哈希 ID 与语义 key）共 2439 条。与官方内置中文的差异、已知限制和升级维护流程见该目录的说明文档。
+译文本身记录在 [`Android Clients/zh.json`](Android%20Clients/README.md)，包含两套键（formatjs 哈希 ID 与语义 key）共 2439 条。完整方法论见 [`Android Clients/METHODOLOGY.md`](Android%20Clients/METHODOLOGY.md)：翻译规范、条目分类规则、字节码提取与注入的硬约束、三道校验清单、新版本升级流程。
 
 ## Docker 映射部署（推荐，升级容器不丢）
 
