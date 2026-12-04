@@ -369,6 +369,56 @@ exclusive = all(ref[b] == 1 for b in range(offset, offset + length))
 保留原 ZipInfo 的 compress_type / external_attr / date_time，只换数据
 ```
 
+### 6.7 特例：不在任何语言目录里的消息
+
+有些文案**从来没被翻译过**，连英文都只存在于 `defaultMessage` 里：
+
+```
+{'id': 'transformation.letterbox', 'defaultMessage': 'Letterbox',
+ 'description': 'Letterbox display mode label'}
+{'id': 'transformation.stretch',   'defaultMessage': 'Stretch', ...}
+{'id': 'transformation.zoom',      'defaultMessage': 'Zoom',    ...}
+```
+
+**识别方法**：取该语义键，在全量反汇编里数出现次数。
+
+```
+'<semantic.key>' 出现 1 次  → 只有定义处，任何语言目录都没有 → 本节适用
+出现 2 次以上               → 已在目录里，走 §6.3 常规路径
+```
+
+这类条目的中文对象里没有槽位（同 §6.3 路径③），但有一个额外入口：**改 defaultMessage 字符串**。界面在找不到译文时会回退到它。
+
+**不能直接覆写**，因为这些短串往往是别的串的子串：
+
+| 串 | 被谁包含 |
+|---|---|
+| `Zoom` | `(function PlayerGesturesViewNextResponsiveTsx1(event){...schedulePinchZoom...` |
+| `Stretch` | `reactNativeReanimated_StretchTs1`（worklet 名） |
+| `Letterbox` | `Letterbox display mode label`（description） |
+
+正确做法是**改表项指向一块空闲区**，原字节一个都不碰：
+
+```
+1. 算全池覆盖图：每个表项的 [offset, offset+字节长) 做差分累加
+2. 找 cov == 0 且长度足够的连续区间（起点须为偶数，UTF-16 要求）
+3. 把中文按 UTF-16LE 写进去
+4. 改三个表项：offset 指向新区、length 为字符数、bit0 置 1
+```
+
+**这里有个必须避开的坑**：算覆盖图时，`length == 0xFF` 的项是溢出项，其真实 offset/length 在溢出表里。若把它们当成"跳过"，被它们覆盖的区间会被误判为空洞 —— 本次第一轮就因此写进了某段 React Native 源码中间，把 `processingMappers` 后面的字节覆盖成了乱码。**溢出项必须按其真实长度计入覆盖。**
+
+**校验标准**：改动前后各解析一遍全部字符串（本次 89073 条），逐条比对，只允许目标条目变化：
+
+| 检查 | 本次实测 |
+|---|---|
+| 文件长度 | 16338976 → 16338976，不变 |
+| 字符串条数 | 89073 → 89073，不变 |
+| 内容变化条数 | 3 条（仅目标） |
+| 尾部校验和 | 已重算 |
+
+代价：这类文案改动**对所有语言全局生效**，英文环境也会显示中文。汉化包可接受，官方包不行。
+
 ---
 
 ## 7. 校验清单
@@ -494,6 +544,7 @@ plex.apkm
 | 限制 | 原因 | 影响 |
 |---|---|---|
 | 21 条译文写不进 APK | 这些 key 在官方中文对象里**没有槽位**，object buffer 长度编译期固定 | `Album Gain`、`Channels`、`Sample Rate` 等音频技术项仍显示英文 |
+| 显示模式三项跨语言生效 | `Letterbox`/`Stretch`/`Zoom` 走 §6.7 的 defaultMessage 方案 | 这三个词在英文环境下也显示中文（信箱模式的替代译法：原比例 / 拉伸 / 裁切） |
 | 「开源许可」页少一段 | FreeType 许可证被用作腾挪空间 | 该页显示一句中文提示，其余不受影响 |
 | 签名与官方不同 | 自签证书 | **必须先卸载官方版**；之后不能用 Play 商店升级 |
 | 只能覆盖同密钥的包 | 密钥固定 | 密钥丢了就得卸载重装 |
