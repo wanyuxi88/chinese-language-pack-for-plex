@@ -106,6 +106,9 @@ python tools/progress.py --upstream /path/to/extracted --write
 - Plex Media Server for Docker
 - Plex Media Server for NAS（套件）
 
+### Plex for Android
+- Plex for Android（手机 / 平板 / Android TV）
+
 ## 使用方法
 ### Plex Desktop
 请下载 Web Clients 文件夹内的 `zh.json` 文件，然后替换你的 Plex 目录中的 `zh.json` 文件，重启 Plex 客户端后即可生效（请确保文件的权限和模式与原文件一致）。你可以参考以下地址找到你的 `zh.json` 文件。
@@ -154,6 +157,11 @@ C:\Program Files\Plex\Plex Media Server\Resources\locale\zh_CN\LC_MESSAGES/plex.
 # Synology
 /volume1/@appstore/PlexMediaServer/Resources/locale/zh_CN/LC_MESSAGES/plex.mo
 ```
+
+### Plex for Android
+Android 端的界面文案不在资源文件里，而是编译进 Hermes 字节码（`assets/index.android.bundle`）的 react-intl 消息目录，因此**无法通过替换文件生效**，需要安装重打包的 APK。
+
+译文本身记录在 [`Android Clients/zh.json`](Android%20Clients/README.md)，包含两套键（formatjs 哈希 ID 与语义 key）共 2439 条。与官方内置中文的差异、已知限制和升级维护流程见该目录的说明文档。
 
 ## Docker 映射部署（推荐，升级容器不丢）
 
