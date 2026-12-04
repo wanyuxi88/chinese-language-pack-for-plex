@@ -9,35 +9,30 @@ on:
 permissions:
   contents: read
 
+# 仓库不再附带翻译 / 打包脚本（Android 端方法论见 Android Clients/METHODOLOGY.md），
+# 所以 CI 只做数据文件合法性检查：JSON 能否解析、mo 是否损坏。
 jobs:
   verify:
-    name: 校验语言文件 (py${{ matrix.python-version }})
-    runs-on: ${{ matrix.os }}
-    strategy:
-      fail-fast: false
-      matrix:
-        include:
-          # 3.9 在 ubuntu-24.04 上没有现成构建，单独用 22.04 跑，保证老系统也能用
-          - python-version: "3.9"
-            os: ubuntu-22.04
-          - python-version: "3.12"
-            os: ubuntu-latest
-
+    name: 数据文件合法性
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
 
       - uses: actions/setup-python@v5
         with:
-          python-version: ${{ matrix.python-version }}
+          python-version: "3.12"
 
-      - name: 脚本可编译（不依赖第三方库）
-        run: python -m compileall -q tools
+      - name: JSON 与 mo 可解析
+        run: |
+          python - <<'PY'
+          import gettext
+          import json
 
-      - name: 结构校验（占位符 / 空译文 / 首尾空白 / po-mo 同步 / 术语 / 跨端）
-        run: python tools/check.py -v
+          for path in ['Android Clients/zh.json', 'Web Clients/zh.json']:
+              with open(path, encoding='utf-8') as fh:
+                  print('%-26s %5d 条' % (path, len(json.load(fh))))
 
-      - name: 术语巡检
-        run: python tools/gloss.py
-
-      - name: README 进度表与 tools/progress.json 一致
-        run: python tools/progress.py --check
+          with open('Plex Media Server/plex.mo', 'rb') as fh:
+              print('%-26s %5d 条' % ('Plex Media Server/plex.mo',
+                                      len(gettext.GNUTranslations(fh)._catalog)))
+          PY

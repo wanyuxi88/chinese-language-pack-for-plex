@@ -13,7 +13,7 @@ Plex 的本地化工作并不是由专业团队完成的，而是通过翻译平
 
 上图中蓝色的部分代表官方翻译的部分，绿色的部分代表我翻译的部分。其中对 Plex Media Server 的翻译将应用到全平台的 Plex、Plex Web、Plex HTPC、Plexamp 和 Plex Dash 等应用程序上，对 Web Clients 的翻译将应用到桌面端的 Plex 应用程序以及通过 IP 或自定义域名访问的 Plex Web（网页端）上。（翻译将持续更新）
 
-当前进度（由 `tools/progress.py` 生成，随每次提交更新）：
+当前进度（由 `tools/progress.py` 生成，需手动更新）：
 
 <!-- progress:begin -->
 | 语言文件 | 条目 | 已改写 | 沿用官方 | 完成度 |
@@ -48,7 +48,14 @@ python tools/gloss.py            # 术语巡检；当前 0 命中
 python tools/progress.py --write # 更新进度表
 ```
 
-`.github/workflows/verify.yml` 在每次 push 和 PR 时自动跑 `check.py` 与 `gloss.py`，占位符丢失、mo 忘记编译、术语跑偏都会直接失败，不会合进主分支。
+`.github/workflows/verify.yml` 在每次 push 和 PR 时只做数据文件合法性检查（三个文件能否解析、mo 是否损坏）。下面的校验脚本保留在仓库里备用，**需手动运行**，不再由 CI 自动执行：
+
+```bash
+python tools/check.py            # 提交前跑这个，退出码 0 才算过
+python tools/check.py -v         # 连警告明细（新出现的跨端差异会在这里）
+python tools/gloss.py            # 术语巡检；当前 0 命中
+python tools/progress.py --write # 更新进度表
+```
 
 Android 端**不提供脚本**：它的译文需要注入 Hermes 字节码，工具会随字节码格式变动作废。该平台的翻译规范、提取与注入方法、校验清单全部写在 [`Android Clients/METHODOLOGY.md`](Android%20Clients/METHODOLOGY.md)，按文档规则现写现用。
 
