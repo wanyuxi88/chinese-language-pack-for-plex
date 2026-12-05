@@ -476,6 +476,7 @@ exclusive = all(ref[b] == 1 for b in range(offset, offset + length))
 apksigner verify out/Plex-<ver>-arm64-v8a-zh.apk          # 签名通过
 aapt2 dump badging out/...apk | grep -E "^package|native-code"
 #   native-code 只能有一个架构（'arm64-v8a' 或 'armeabi-v7a'）
+#   versionName / versionCode 必须与 x/info.json 完全一致（§8.4）
 aapt2 dump xmltree --file AndroidManifest.xml out/...apk | grep -i split
 #   不能出现 isSplitRequired / requiredSplitTypes
 ```
@@ -529,6 +530,23 @@ plex.apkm
 密钥随仓库提供：`signing/repack.jks`，别名 `plexrepack`，库口令与密钥口令均为 `android`。证书 SHA-256 指纹与使用说明见 [`signing/README.md`](signing/README.md)。
 
 任何重建都必须用这把密钥，不要临时生成新的 —— 生成的包装上会与已安装版本签名冲突。
+
+### 8.4 产物清单必须与原包一致（硬规则）
+
+打包只改语言，**不改清单里的任何属性**：`versionName`、`versionCode`、`minSdk`、`targetSdk`、权限、包名，全部保持官方 `info.json` / `base.apk` 的原值。唯一被改动的字节是 `assets/index.android.bundle` 里的译文。
+
+```bash
+# 签名前后各核一次，三个值必须与官方一致
+aapt2 dump badging out/Plex-<ver>-<arch>-zh.apk | grep -E "^package:|native-code"
+```
+
+| 为什么 | 说明 |
+|---|---|
+| 可追溯 | 包名 `com.plexapp.android` + 官方版本号，一看就知道对应哪个官方版本，与 `info.json` 对得上 |
+| 不阻断官方升级 | 把 `versionCode` 抬高，官方后续版本可能反而低于它，系统会判为降级而拒绝安装；用户只能卸载，卸载清空 App 数据 |
+| 不动清单 = 风险最小 | 清单是等长二进制改写的高危区（字符串池 + 整型属性），非必要不碰 |
+
+> 排障例外：只有在需要验证「设备上跑的到底是不是本包」时，才临时改 `versionName`/`versionCode` 做标记包（等长覆写），验证完即丢弃，正式产物仍用原值。
 
 > 这个仓库是公开的，密钥实际处于公开状态。侧载前用 `apksigner verify --print-certs` 核对指纹，确认包确实由本项目签发。详见 `signing/README.md` 的风险说明。
 
