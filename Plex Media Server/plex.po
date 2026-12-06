@@ -10,7 +10,7 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "'agent' is invalid for the selected library type"
-msgstr "「代理」不适用于所选的资料库类型"
+msgstr "「代理」不适用于所选的媒体库类型"
 
 msgid "'agent' is missing or invalid"
 msgstr "“代理”缺失或无效"
@@ -127,7 +127,7 @@ msgid "9"
 msgstr "9"
 
 msgid "A global path to music videos for all music libraries."
-msgstr "所有音乐资料库共用的音乐视频全局路径。"
+msgstr "所有音乐媒体库共用的音乐视频全局路径。"
 
 msgid "A server restart is required for a change to take effect."
 msgstr "更改需重启服务器后生效。"
@@ -159,7 +159,7 @@ msgid "Add Plex Media Server and System memory use for Debug Logging"
 msgstr "在调试日志中增加 Plex 媒体服务器和系统内存的使用量记录"
 
 msgid "Adding to Library"
-msgstr "正在添加到资料库"
+msgstr "正在添加到媒体库"
 
 msgid "Adding {1}"
 msgstr "添加 {1}"
@@ -288,7 +288,7 @@ msgid "All {1} Events"
 msgstr "全部 {1} 活动"
 
 msgid "Allow Cinema Trailers to play before items in this library."
-msgstr "允许在播放此资料库中的视频前，先播放影院预告片。"
+msgstr "允许在播放此媒体库中的视频前，先播放影院预告片。"
 
 msgid "Allow Plex Media Server tokens in logs"
 msgstr "允许在日志中记录 Plex 媒体服务器令牌"
@@ -306,7 +306,7 @@ msgid "Allow this server to send events to external services."
 msgstr "允许此服务器将事件发送到外部服务。"
 
 msgid "Allow this server to send push notifications to mobile devices. Note: Push notifications are delivered using Plex services. They're associated with your account, and some of them may contain information about the contents of your library."
-msgstr "允许此服务器向移动设备发送推送通知。注意：推送通知通过 Plex 服务发送，与您的账号关联，其中部分通知可能包含您资料库内容的相关信息。"
+msgstr "允许此服务器向移动设备发送推送通知。注意：推送通知通过 Plex 服务发送，与您的账号关联，其中部分通知可能包含您媒体库内容的相关信息。"
 
 msgid "Alphabetical"
 msgstr "按字母顺序"
@@ -916,7 +916,7 @@ msgid "Delete episodes after playing"
 msgstr "播放后删除剧集"
 
 msgid "Deleting Library"
-msgstr "正在删除资料库"
+msgstr "正在删除媒体库"
 
 msgid "Deleting section {1}"
 msgstr "正在删除第 {1} 部分"
@@ -999,7 +999,7 @@ msgid "Display notifications"
 msgstr "显示通知"
 
 msgid "Display notifications when updating libraries."
-msgstr "更新资料库时显示通知。"
+msgstr "更新媒体库时显示通知。"
 
 msgid "DoVi"
 msgstr "DoVi"
@@ -1240,7 +1240,7 @@ msgid "Find extras"
 msgstr "查找额外内容"
 
 msgid "Find lyrics for tracks in this library automatically."
-msgstr "自动为此资料库中的曲目查找歌词。"
+msgstr "自动为此媒体库中的曲目查找歌词。"
 
 msgid "Find trailers and extras automatically (Plex Pass required)"
 msgstr "自动查找预告片和附加内容（需要 Plex 通行证）"
@@ -1270,7 +1270,7 @@ msgid "Friendly name"
 msgstr "友好名称"
 
 msgid "Generate ad markers for items in this library."
-msgstr "为此资料库中的项目生成广告标记。"
+msgstr "为此媒体库中的项目生成广告标记。"
 
 msgid "Generate chapter thumbnails"
 msgstr "生成章节缩略图"
@@ -1288,7 +1288,7 @@ msgid "Generate video preview thumbnails"
 msgstr "生成预览缩略图"
 
 msgid "Generate video preview thumbnails for items in this library when enabled in server settings."
-msgstr "在服务器设置中启用了此功能时，为此资料库中的项目生成预览缩略图。"
+msgstr "在服务器设置中启用了此功能时，为此媒体库中的项目生成预览缩略图。"
 
 msgid "Generating loudness data"
 msgstr "正在生成音量数据"
@@ -1411,7 +1411,7 @@ msgid "In Progress"
 msgstr "观看中"
 
 msgid "Include Cinema Trailers from movies in my library"
-msgstr "包含资料库中电影的影院预告片"
+msgstr "包含媒体库中电影的影院预告片"
 
 msgid "Include Cinema Trailers from new and upcoming movies in theaters"
 msgstr "包含新上映和即将上映的院线电影的预告片"
@@ -1420,16 +1420,16 @@ msgid "Include Cinema Trailers from new and upcoming movies on Blu-ray"
 msgstr "包含新上映和即将上映的蓝光电影的预告片"
 
 msgid "Include extras with subtitles in Library language"
-msgstr "包含带有资料库语言字幕的额外内容"
+msgstr "包含带有媒体库语言字幕的额外内容"
 
 msgid "Include in home screen and global search"
 msgstr "包含在主页和全局搜索中"
 
 msgid "Include music libraries in automatic updates"
-msgstr "自动更新时包含音乐资料库"
+msgstr "自动更新时包含音乐媒体库"
 
 msgid "Include related content from shared libraries"
-msgstr "包含共享资料库中的相关内容"
+msgstr "包含共享媒体库中的相关内容"
 
 msgid "Include related external content"
 msgstr "包含相关的外部内容"
@@ -1517,29 +1517,29 @@ msgid "Lens"
 msgstr "镜头"
 
 msgid "Libraries"
-msgstr "资料库"
+msgstr "媒体库"
 
 msgid "Library"
-msgstr "资料库"
+msgstr "媒体库"
 
 msgctxt "Library"
 msgid "Recently Added in {1}"
 msgstr "最近添加到 {1} 的内容"
 
 msgid "Library Playlists"
-msgstr "资料库播放列表"
+msgstr "媒体库播放列表"
 
 msgid "Library Radio"
-msgstr "资料库电台"
+msgstr "媒体库电台"
 
 msgid "Library Sections"
-msgstr "资料库分区"
+msgstr "媒体库分区"
 
 msgid "Library default"
-msgstr "资料库默认"
+msgstr "媒体库默认"
 
 msgid "Library scan interval"
-msgstr "资料库扫描间隔"
+msgstr "媒体库扫描间隔"
 
 msgid "Limit remote stream bitrate"
 msgstr "限制远程串流码率"
@@ -1560,7 +1560,7 @@ msgid "Lineups are from different providers"
 msgstr "频道表来自不同的提供方"
 
 msgid "Linux systems limit the maximum number of watched directories; this may cause problems with large music libraries."
-msgstr "Linux 系统对可监视的目录数量有上限，音乐资料库较大时可能出问题。"
+msgstr "Linux 系统对可监视的目录数量有上限，音乐媒体库较大时可能出问题。"
 
 msgid "List of IP addresses and networks that are allowed without auth"
 msgstr "无需身份验证即可访问的 IP 地址和网络列表"
@@ -1635,7 +1635,7 @@ msgid "Media download by {1}"
 msgstr "{1} 下载了媒体"
 
 msgid "Media server tokens can be used to gain access to library content. Don't share logs containing tokens publicly. A server restart is required for a change to take effect."
-msgstr "媒体服务器令牌可用于访问资料库内容。请勿公开分享含令牌的日志。更改后需重启服务器才能生效。"
+msgstr "媒体服务器令牌可用于访问媒体库内容。请勿公开分享含令牌的日志。更改后需重启服务器才能生效。"
 
 msgid "Media that has not been watched in this many weeks will not appear in Continue Watching."
 msgstr "超过这么多周未观看的媒体不会出现在「继续观看」中。"
@@ -1909,7 +1909,7 @@ msgid "Path to a PKCS #12 file containing a certificate and private key to enabl
 msgstr "包含证书与私钥的 PKCS #12 文件路径，用于为自定义域名启用 TLS。"
 
 msgid "Path to a program which postprocesses the recording before adding to the library. The script must be in {1}"
-msgstr "在加入资料库前对录制内容进行后期处理的程序路径。此脚本必须位于 {1} 中"
+msgstr "在加入媒体库前对录制内容进行后期处理的程序路径。此脚本必须位于 {1} 中"
 
 msgid "Perform extensive media analysis during maintenance"
 msgstr "维护期间执行深度媒体分析"
@@ -1967,7 +1967,7 @@ msgid "Plex Media Server will attempt to use hardware-accelerated video codecs w
 msgstr "Plex 媒体服务器会在编解码视频时尝试使用硬件加速。硬件加速能提升转码速度、支持更多并发转码，但也可能降低画质与兼容性。"
 
 msgid "Plex Mixes are not available until the library has finished its first scan."
-msgstr "资料库完成首次扫描前，Plex Mix 不可用。"
+msgstr "媒体库完成首次扫描前，Plex Mix 不可用。"
 
 msgid "Plex Music"
 msgstr "Plex 音乐"
@@ -1994,7 +1994,7 @@ msgid "Prefer HD"
 msgstr "首选 HD"
 
 msgid "Prefer artwork based on library language"
-msgstr "优先使用资料库语言对应的图片"
+msgstr "优先使用媒体库语言对应的图片"
 
 msgid "Prefer higher quality encoding"
 msgstr "优先采用画质更高的编码"
@@ -2153,7 +2153,7 @@ msgid "Rediscover"
 msgstr "重新发现"
 
 msgid "Refresh library metadata periodically"
-msgstr "定期刷新资料库元数据"
+msgstr "定期刷新媒体库元数据"
 
 msgid "Refresh local metadata every three days"
 msgstr "每三天刷新本地元数据"
@@ -2192,7 +2192,7 @@ msgid "Release date"
 msgstr "发布日期"
 
 msgid "Remember and resume from your previous listening position. Useful for libraries with long-form audio content."
-msgstr "记住上次的收听位置，下次接着播放。适合有声书等长篇音频资料库。"
+msgstr "记住上次的收听位置，下次接着播放。适合有声书等长篇音频媒体库。"
 
 msgid "Remixes"
 msgstr "混音"
@@ -2219,7 +2219,7 @@ msgid "Resolution"
 msgstr "分辨率"
 
 msgid "Restrict where content from this library should appear."
-msgstr "限制此资料库的内容可以出现在哪些位置。"
+msgstr "限制此媒体库的内容可以出现在哪些位置。"
 
 msgid "Run a partial scan when changes are detected"
 msgstr "在检测到变更时执行局部扫描"
@@ -2237,10 +2237,10 @@ msgid "SDH"
 msgstr "SDH"
 
 msgid "Scan my library automatically"
-msgstr "自动扫描我的资料库"
+msgstr "自动扫描我的媒体库"
 
 msgid "Scan my library periodically"
-msgstr "定期扫描我的资料库"
+msgstr "定期扫描我的媒体库"
 
 msgid "Scanning"
 msgstr "正在扫描"
@@ -2333,7 +2333,7 @@ msgid "Set the size of the main database cache size in MB. Changes take effect w
 msgstr "设置主数据库缓存大小（MB）。更改在服务器重启后生效。"
 
 msgid "Set whether items in your library may be replaced by higher resolution recordings. This will replace any matching items in your library, not just prior DVR recordings."
-msgstr "设置资料库中的项目是否可被更高清晰度的录制内容替换。这会替换资料库中所有匹配的项目，而不只是此前的数字录像机录制内容。"
+msgstr "设置媒体库中的项目是否可被更高清晰度的录制内容替换。这会替换媒体库中所有匹配的项目，而不只是此前的数字录像机录制内容。"
 
 msgid "Shared"
 msgstr "已分享"
@@ -2387,7 +2387,7 @@ msgid "Show suggestions and additional albums from TIDAL, and include TIDAL trac
 msgstr "显示来自 TIDAL 的推荐和其他专辑，并在艺人电台中包含来自 TIDAL 的曲目。"
 
 msgid "Show suggestions and additional albums from libraries shared with you, and include shared tracks in Artist Radio."
-msgstr "显示与您分享的资料库中的推荐和其他专辑，并在艺人电台中包含分享的曲目。"
+msgstr "显示与您分享的媒体库中的推荐和其他专辑，并在艺人电台中包含分享的曲目。"
 
 msgid "Show this collection and its items"
 msgstr "显示此合集及其中的项目"
@@ -2620,7 +2620,7 @@ msgid "The butler performed sonic analysis on {1} batches of albums."
 msgstr "后台任务已完成 {1} 批专辑的声学分析。"
 
 msgid "The butler refreshed all libraries."
-msgstr "后台任务已刷新所有资料库。"
+msgstr "后台任务已刷新所有媒体库。"
 
 msgid "The butler refreshed {1} artists."
 msgstr "后台任务已刷新 {1} 位艺人。"
@@ -2653,7 +2653,7 @@ msgid "The default duration to record before the scheduled time."
 msgstr "预定开始时间之前默认提前录制的时长。"
 
 msgid "The destination library or location did not exist"
-msgstr "目标资料库或位置不存在"
+msgstr "目标媒体库或位置不存在"
 
 msgid "The device does not exist"
 msgstr "此设备不存在"
@@ -2992,7 +2992,7 @@ msgid "Up Next in {1}"
 msgstr "接下来：{1}"
 
 msgid "Update all libraries during maintenance"
-msgstr "维护期间更新所有资料库"
+msgstr "维护期间更新所有媒体库"
 
 msgid "Upgrade media analysis during maintenance"
 msgstr "维护时升级媒体分析"
@@ -3013,7 +3013,7 @@ msgid "Use local assets"
 msgstr "使用本地资源"
 
 msgid "Use localized posters when available. This is determined by the library language setting."
-msgstr "有本地化海报时优先使用，是否可用由资料库语言设置决定。"
+msgstr "有本地化海报时优先使用，是否可用由媒体库语言设置决定。"
 
 msgid "Use original title"
 msgstr "使用原始标题"
@@ -3031,10 +3031,10 @@ msgid "Use season titles when available."
 msgstr "有季标题时优先使用。"
 
 msgid "Use the original title for this item regardless of the library language."
-msgstr "无论资料库使用哪种语言，始终为此项目使用原始标题。"
+msgstr "无论媒体库使用哪种语言，始终为此项目使用原始标题。"
 
 msgid "Use the original titles for all items regardless of the library language."
-msgstr "无论资料库使用哪种语言，始终为所有项目使用原始标题。"
+msgstr "无论媒体库使用哪种语言，始终为所有项目使用原始标题。"
 
 msgid "User currently viewing the content"
 msgstr "当前正在观看此内容的用户"
@@ -3064,7 +3064,7 @@ msgid "Video preview thumbnail frame duration"
 msgstr "视频预览缩略图的帧持续时间"
 
 msgid "Video preview thumbnails provide live updates in Now Playing and while seeking on supported apps. Thumbnail generation may take a long time, cause high CPU usage, and consume additional disk space. You can turn off thumbnail generation for individual libraries in the library's advanced settings."
-msgstr "预览缩略图可在支持的应用程序中为“正在播放”和拖动进度提供实时画面。生成缩略图可能耗时较长、占用较高 CPU 并消耗额外磁盘空间。您可以在各资料库的高级设置中关闭缩略图生成。"
+msgstr "预览缩略图可在支持的应用程序中为“正在播放”和拖动进度提供实时画面。生成缩略图可能耗时较长、占用较高 CPU 并消耗额外磁盘空间。您可以在各媒体库的高级设置中关闭缩略图生成。"
 
 msgid "Visibility"
 msgstr "可见性"
@@ -3088,16 +3088,16 @@ msgid "What's On Now"
 msgstr "正在播出"
 
 msgid "When changes to library folders are detected, only scan the folder that changed."
-msgstr "检测到资料库文件夹发生变化时，仅扫描发生变化的文件夹。"
+msgstr "检测到媒体库文件夹发生变化时，仅扫描发生变化的文件夹。"
 
 msgid "When enabled, richer information is downloaded for some shows and movies. This makes guide refreshing slower."
 msgstr "启用后，某些节目和电影会下载更丰富的信息，节目指南刷新也会变慢。"
 
 msgid "When scanning this library, prefer embedded tags and local files if present."
-msgstr "扫描此资料库时，优先使用内嵌标签和本地文件（如有）。"
+msgstr "扫描此媒体库时，优先使用内嵌标签和本地文件（如有）。"
 
 msgid "When scanning this library, use local posters and artwork if present."
-msgstr "扫描此资料库时，优先使用本地已有的海报和图片。"
+msgstr "扫描此媒体库时，优先使用本地已有的海报和图片。"
 
 msgid "Where to automatically obtain album cover art."
 msgstr "专辑封面图片的自动获取来源。"
@@ -3144,7 +3144,7 @@ msgid "You have too many active streams."
 msgstr "当前进行的串流过多。"
 
 msgid "Your library will be updated automatically when changes to library folders are detected."
-msgstr "检测到资料库文件夹发生变化时，您的资料库会自动更新。"
+msgstr "检测到媒体库文件夹发生变化时，您的媒体库会自动更新。"
 
 msgid "[Experimental] This can save disk space and improve compatibility. Converting requires a fast CPU."
 msgstr "[实验性] 这可以节省磁盘空间并提高兼容性。转换需要高性能 CPU。"
@@ -3222,7 +3222,7 @@ msgid "hourly"
 msgstr "每小时"
 
 msgid "iTunes library XML path"
-msgstr "iTunes 资料库 XML 路径"
+msgstr "iTunes 媒体库 XML 路径"
 
 msgid "is"
 msgstr "是"
@@ -3276,19 +3276,19 @@ msgid "{1} Star"
 msgstr "{1} 颗星"
 
 msgid "Detect credits and allow credits skipping for items in this library when enabled in server settings."
-msgstr "在服务器设置中启用后，会为此资料库中的项目检测片尾并允许跳过片尾。"
+msgstr "在服务器设置中启用后，会为此媒体库中的项目检测片尾并允许跳过片尾。"
 
 msgid "Detect intros and allow intro skipping for items in this library when enabled in server settings."
-msgstr "在服务器设置中启用后，会为此资料库中的项目检测片头并允许跳过片头。"
+msgstr "在服务器设置中启用后，会为此媒体库中的项目检测片头并允许跳过片头。"
 
 msgid "How to display collections on the Library tab."
-msgstr "如何在资料库页面显示合集。"
+msgstr "如何在媒体库页面显示合集。"
 
 msgid "Hide collections but show their items"
 msgstr "隐藏合集，但显示其中的项目"
 
 msgid "How the items in the collection are displayed on the Library tab."
-msgstr "合集项目在资料库标签页中的显示方式。"
+msgstr "合集项目在媒体库标签页中的显示方式。"
 
 msgid "Hide this collection but show its items"
 msgstr "隐藏此合集，但显示其中的项目"
@@ -3324,7 +3324,7 @@ msgid "Account default"
 msgstr "账号默认"
 
 msgid "Always include English language Cinema Trailers for trailers of movies not in my library."
-msgstr "对于不在资料库中的电影，始终包含其英语预告片"
+msgstr "对于不在媒体库中的电影，始终包含其英语预告片"
 
 msgid "Unwatched"
 msgstr "未观看"
@@ -3366,13 +3366,13 @@ msgid "Enable voice activity detection"
 msgstr "启用语音活动检测"
 
 msgid "Detect voice activity for items in this library when enabled in server settings. This is required for subtitle auto-sync functionality."
-msgstr "在服务器设置中启用后，会为此资料库中的项目检测语音活动。字幕自动同步功能依赖于此。"
+msgstr "在服务器设置中启用后，会为此媒体库中的项目检测语音活动。字幕自动同步功能依赖于此。"
 
 msgid "Generate voice activity data"
 msgstr "生成语音活动数据"
 
 msgid "Detects voice activity data for movies and episodes. This is used to help syncronize subtitles to the audio track. This detection can be toggled per-library by editing the individual library and navigating to the advanced section."
-msgstr "检测电影和剧集中的语音活动数据，用于帮助将字幕与音轨对齐。编辑单个资料库并进入高级设置，即可按资料库单独启用或关闭此功能。"
+msgstr "检测电影和剧集中的语音活动数据，用于帮助将字幕与音轨对齐。编辑单个媒体库并进入高级设置，即可按媒体库单独启用或关闭此功能。"
 
 msgid "Unwatched Videos"
 msgstr "未观看的视频"
@@ -3408,7 +3408,7 @@ msgid "Allow matching to explicit content"
 msgstr "允许匹配限制级内容"
 
 msgid "Allow matching to adult/pornographic titles and returning adult titles in fix match results. This may hide the title from some features like your Watchlist."
-msgstr "允许匹配成人内容，并在“修正匹配”结果中返回成人标题。这可能会让此标题在“关注列表”等功能中被隐藏。"
+msgstr "允许匹配成人内容，并在“修正匹配”结果中返回成人标题。这可能会让此标题在“待看清单”等功能中被隐藏。"
 
 msgid "How to sort the episodes for shows."
 msgstr "如何排序节目的剧集。"
@@ -3531,7 +3531,7 @@ msgid "How to sort the albums for this artist."
 msgstr "此艺人专辑的排序方式。"
 
 msgid "If this is enabled legacy agents will be available when setting up new libraries. Requires browser refresh after changing."
-msgstr "启用后，新建资料库时可以选择旧版代理。更改后需要刷新浏览器。"
+msgstr "启用后，新建媒体库时可以选择旧版代理。更改后需要刷新浏览器。"
 
 msgid "Limit the number of simultaneous video transcode streams your server can utilize on your CPU"
 msgstr "限制服务器 CPU 可同时处理的视频转码串流数量"
@@ -3582,7 +3582,7 @@ msgid "Show Edition"
 msgstr "节目版本"
 
 msgid "Show legacy agents during library setup"
-msgstr "在资料库设置中显示旧版代理"
+msgstr "在媒体库设置中显示旧版代理"
 
 msgid "Subtitle Codec"
 msgstr "字幕编解码器"
@@ -3594,7 +3594,7 @@ msgid "The butler cleaned {1} directories."
 msgstr "后台任务已清理 {1} 个目录。"
 
 msgid "The metadata agent provider group is being used by a library section and cannot be deleted."
-msgstr "此元数据代理提供方组正被某个资料库分类使用，无法删除。"
+msgstr "此元数据代理提供方组正被某个媒体库分类使用，无法删除。"
 
 msgid "The metadata agent provider group is being used by metadata items and cannot be deleted."
 msgstr "此元数据代理提供方组正被元数据项目使用，无法删除。"
