@@ -306,7 +306,7 @@ msgid "Allow this server to send events to external services."
 msgstr "允许此服务器将事件发送到外部服务。"
 
 msgid "Allow this server to send push notifications to mobile devices. Note: Push notifications are delivered using Plex services. They're associated with your account, and some of them may contain information about the contents of your library."
-msgstr "允许此服务器向移动设备发送推送通知。注意：推送通知通过 Plex 服务发送，与您的账号关联，其中部分通知可能包含您媒体库内容的相关信息。"
+msgstr "允许此服务器向移动设备发送推送通知。注意：推送通知通过 Plex 服务发送，与你的账号关联，其中部分通知可能包含你媒体库内容的相关信息。"
 
 msgid "Alphabetical"
 msgstr "按字母顺序"
@@ -469,7 +469,7 @@ msgid "Artists"
 msgstr "艺人"
 
 msgid "Artists You Might Like"
-msgstr "您可能喜欢的艺人"
+msgstr "你可能喜欢的艺人"
 
 msgid "Artists on Tour"
 msgstr "巡演艺人"
@@ -768,7 +768,7 @@ msgid "Could not move recorded media to destination"
 msgstr "无法将录制的媒体移动到目标位置"
 
 msgid "Could not tune channel. Please check your tuner or antenna."
-msgstr "无法调谐频道。请检查您的调谐器或天线。"
+msgstr "无法调谐频道。请检查你的调谐器或天线。"
 
 msgid "Country"
 msgstr "国家/地区"
@@ -1572,13 +1572,13 @@ msgid "Live TV & DVR"
 msgstr "直播电视和数字录像机"
 
 msgid "Load album reviews and critic ratings from the cloud. Might make you reconsider your taste in music."
-msgstr "从云端加载乐评与媒体评分。说不定会让您重新审视自己的音乐品味。"
+msgstr "从云端加载乐评与媒体评分。说不定会让你重新审视自己的音乐品味。"
 
 msgid "Load artist biography data from the cloud."
 msgstr "从云端加载艺人简介数据。"
 
 msgid "Load concert data for artists, in case you leave the house."
-msgstr "加载艺人的演唱会信息，方便您外出时查看。"
+msgstr "加载艺人的演唱会信息，方便你外出时查看。"
 
 msgid "Load popular track data, which powers radio stations and the popular tracks area."
 msgstr "加载热门曲目数据，为电台和热门曲目版块提供支持。"
@@ -1662,7 +1662,7 @@ msgid "Minutes before start"
 msgstr "开始前几分钟"
 
 msgid "Mixes For You"
-msgstr "为您混音"
+msgstr "为你混音"
 
 msgid "Model"
 msgstr "型号"
@@ -1711,7 +1711,7 @@ msgid "Movies On Now"
 msgstr "正在播出的电影"
 
 msgid "Movies You Might Like"
-msgstr "您可能喜欢的电影"
+msgstr "你可能喜欢的电影"
 
 msgid "Movies on Now"
 msgstr "正在播出的电影"
@@ -2135,7 +2135,7 @@ msgid "Recommended"
 msgstr "推荐"
 
 msgid "Recommended For You"
-msgstr "为您推荐"
+msgstr "为你推荐"
 
 msgid "Record Label"
 msgstr "唱片公司"
@@ -2147,7 +2147,7 @@ msgid "Recording Priority"
 msgstr "录制优先级"
 
 msgid "Recording failed. Please check your tuner or antenna."
-msgstr "录制失败。请检查您的调谐器或天线。"
+msgstr "录制失败。请检查你的调谐器或天线。"
 
 msgid "Rediscover"
 msgstr "重新发现"
@@ -2387,7 +2387,7 @@ msgid "Show suggestions and additional albums from TIDAL, and include TIDAL trac
 msgstr "显示来自 TIDAL 的推荐和其他专辑，并在艺人电台中包含来自 TIDAL 的曲目。"
 
 msgid "Show suggestions and additional albums from libraries shared with you, and include shared tracks in Artist Radio."
-msgstr "显示与您分享的媒体库中的推荐和其他专辑，并在艺人电台中包含分享的曲目。"
+msgstr "显示与你分享的媒体库中的推荐和其他专辑，并在艺人电台中包含分享的曲目。"
 
 msgid "Show this collection and its items"
 msgstr "显示此合集及其中的项目"
@@ -2399,7 +2399,7 @@ msgid "Shows On Now"
 msgstr "正在播出的电视节目"
 
 msgid "Shows You Might Like"
-msgstr "您可能喜欢的剧集"
+msgstr "你可能喜欢的剧集"
 
 msgid "Shows on Now"
 msgstr "正在播出的电视节目"
@@ -2578,7 +2578,7 @@ msgid "The butler analyzed {1} items."
 msgstr "后台任务已分析 {1} 个项目。"
 
 msgid "The butler backed up your database."
-msgstr "后台任务已备份您的数据库。"
+msgstr "后台任务已备份你的数据库。"
 
 msgid "The butler cleaned {1} media bundles."
 msgstr "后台任务已清理 {1} 个媒体包。"
@@ -2608,7 +2608,7 @@ msgid "The butler generated {1} video preview thumbnails."
 msgstr "后台任务已为 {1} 个视频生成预览缩略图。"
 
 msgid "The butler optimized your database."
-msgstr "后台任务已优化您的数据库。"
+msgstr "后台任务已优化你的数据库。"
 
 msgid "The butler performed deep analysis on {1} files."
 msgstr "后台任务已对 {1} 个文件执行深度分析。"
@@ -2638,7 +2638,7 @@ msgid "The butler refreshed {1} shows."
 msgstr "后台任务已刷新 {1} 个节目。"
 
 msgid "The butler wasn't able to back up your database."
-msgstr "后台任务无法备份您的数据库。"
+msgstr "后台任务无法备份你的数据库。"
 
 msgid "The cleanup cleaned {1} media bundles."
 msgstr "清理程序已清理 {1} 个媒体包。"
@@ -2803,7 +2803,7 @@ msgid "This feature is Plex Pass only."
 msgstr "此功能仅适用于 Plex 通行证用户。"
 
 msgid "This helps us improve your experience."
-msgstr "帮助我们改善您的使用体验。"
+msgstr "帮助我们改善你的使用体验。"
 
 msgid "This name will be used to identify this media server to other computers on your network. If you leave it blank, your computer's name will be used instead."
 msgstr "此名称用于在网络上的其他电脑中标识这台媒体服务器。留空则使用电脑的名称。"
@@ -3064,7 +3064,7 @@ msgid "Video preview thumbnail frame duration"
 msgstr "视频预览缩略图的帧持续时间"
 
 msgid "Video preview thumbnails provide live updates in Now Playing and while seeking on supported apps. Thumbnail generation may take a long time, cause high CPU usage, and consume additional disk space. You can turn off thumbnail generation for individual libraries in the library's advanced settings."
-msgstr "预览缩略图可在支持的应用程序中为“正在播放”和拖动进度提供实时画面。生成缩略图可能耗时较长、占用较高 CPU 并消耗额外磁盘空间。您可以在各媒体库的高级设置中关闭缩略图生成。"
+msgstr "预览缩略图可在支持的应用程序中为“正在播放”和拖动进度提供实时画面。生成缩略图可能耗时较长、占用较高 CPU 并消耗额外磁盘空间。你可以在各媒体库的高级设置中关闭缩略图生成。"
 
 msgid "Visibility"
 msgstr "可见性"
@@ -3144,7 +3144,7 @@ msgid "You have too many active streams."
 msgstr "当前进行的串流过多。"
 
 msgid "Your library will be updated automatically when changes to library folders are detected."
-msgstr "检测到媒体库文件夹发生变化时，您的媒体库会自动更新。"
+msgstr "检测到媒体库文件夹发生变化时，你的媒体库会自动更新。"
 
 msgid "[Experimental] This can save disk space and improve compatibility. Converting requires a fast CPU."
 msgstr "[实验性] 这可以节省磁盘空间并提高兼容性。转换需要高性能 CPU。"
@@ -3678,10 +3678,10 @@ msgid "unavailable"
 msgstr "不可用"
 
 msgid "\"{1}\" asked to stop your playback from this server. The device might be busy, restarting, or under maintenance. Try again in a few minutes."
-msgstr "“{1}”要求停止您在此服务器上的播放。可能是设备正忙、正在重启或正在维护，请过几分钟再试。"
+msgstr "“{1}”要求停止你在此服务器上的播放。可能是设备正忙、正在重启或正在维护，请过几分钟再试。"
 
 msgid "\"{1}\" asked to stop your playback from this server: {2}"
-msgstr "“{1}”要求停止您在此服务器上的播放：{2}"
+msgstr "“{1}”要求停止你在此服务器上的播放：{2}"
 
 msgid "When set to \"Required\", some unencrypted connections (originating from the Media Server computer) will still be allowed and apps that don't support secure connections will not be able to connect at all."
 msgstr "设为“必需”时，仍会允许部分未加密连接（来自运行媒体服务器的这台电脑），但不支持安全连接的应用将完全无法连接。"
