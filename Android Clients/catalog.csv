@@ -2,13 +2,13 @@
 +0GwUq,hash,Name,名称,名称,官方,
 +1kW9R,hash,Updating Plex Live TV Channels,正在更新 Plex 电视直播频道,正在更新 Plex 电视直播频道,官方,
 +25DTx,hash,Always,始终,始终,官方,
-+2VE38,hash,"Create a free account to start watching this and thousands of other free movies, shows, and live TV channels. See what’s trending in streaming, connect with friends, and find your next binge on Plex.",创建免费账户，即可开始观看这部以及数千部其他免费电影、剧集和电视直播频道。看看流媒体上有什么热门内容，与好友保持联系，在 Plex 上找到下一部追剧佳作。,创建免费账户，即可开始观看这部以及数千部其他免费电影、剧集和电视直播频道。看看流媒体上有什么热门内容，与好友保持联系，在 Plex 上找到下一部追剧佳作。,官方,
++2VE38,hash,"Create a free account to start watching this and thousands of other free movies, shows, and live TV channels. See what’s trending in streaming, connect with friends, and find your next binge on Plex.",创建免费账户，即可开始观看这部以及数千部其他免费电影、剧集和电视直播频道。看看流媒体上有什么热门内容，与好友保持联系，在 Plex 上找到下一部追剧佳作。,创建免费账号，即可开始观看这部以及数千部其他免费电影、剧集和电视直播频道。看看流媒体上有什么热门内容，与好友保持联系，在 Plex 上找到下一部追剧佳作。,语言包,术语统一
 +6wH45,hash,Add to {field},添加到 {field},添加到 {field},官方,
 +8EI6S,hash,Live,直播,现场,语言包,按本仓库术语表替换官方译法
 +HFPNS,hash,Say hello to the new Plex on TV.,来认识一下电视版全新的 Plex 吧。,来认识一下电视版全新的 Plex 吧。,官方,
 +IWq1g,hash,"Double tap, hold, and drag vertically to reorder library",双击后按住并垂直拖动，即可重新排序媒体库,双击后按住并垂直拖动，即可重新排序媒体库,官方,
 +JWImc,hash,Find Subtitles…,查找字幕…,查找字幕…,官方,
-+LDuIy,hash,Library,媒体库,资料库,语言包,按本仓库术语表替换官方译法
++LDuIy,hash,Library,媒体库,媒体库,语言包,按本仓库术语表替换官方译法；术语统一
 +TiWcK,hash,Cancel,取消,取消,官方,
 +WoCuc,hash,Restrictions,限制,限制,官方,
 +ZAARP,hash,Unlock Screen,解锁屏幕,解锁屏幕,官方,
@@ -35,7 +35,7 @@
 /+pc0I,hash,"{count, plural, one {1 Episode} other {# Episodes}}","{count, plural, other {# 集}}","{count, plural, other {# 集}}",官方,
 //S7xP,hash,Disabled,已停用,已禁用,语言包,按本仓库术语表替换官方译法
 //Xfpw,hash,Testing,测试,测试,官方,
-/0bIIu,hash,Watchlist,待看清单,关注列表,语言包,按本仓库术语表替换官方译法
+/0bIIu,hash,Watchlist,待看清单,待看清单,语言包,按本仓库术语表替换官方译法；术语统一
 /0qnTg,hash,Channels,,声道数,补译,已注入：改 defaultMessage（跨语言生效）
 /0v23S,hash,Subtitle Problem,字幕问题,字幕问题,官方,
 /4zFgL,hash,(英文缺失),无法发送报告，请稍后再试。,无法发送报告，请稍后再试。,官方,
@@ -76,7 +76,7 @@
 0+xGNw,hash,Currently Locked. Press to Unlock,当前已锁定。按下即可解锁,当前已锁定。按下即可解锁,官方,
 03l9bq,hash,Size,大小,大小,官方,
 0410zg,hash,Add To...,添加到…,添加到…,官方,
-04FxHL,hash,Manage Library Access,管理媒体库访问权限,管理资料库访问权限,语言包,按本仓库术语表替换官方译法
+04FxHL,hash,Manage Library Access,管理媒体库访问权限,管理媒体库访问权限,语言包,按本仓库术语表替换官方译法；术语统一
 04po3v,hash,Play something to control it on {deviceName}.,播放内容后，即可在 {deviceName} 上控制播放。,播放内容后，即可在 {deviceName} 上控制播放。,官方,
 04r1k/,hash,Cancel Recording,取消录制,取消录制,官方,
 0BT4YO,hash,Connecting to a cast receiver will stop music playback. Do you want to continue?,连接投屏接收器会停止音乐播放。要继续吗？,连接投屏接收器会停止音乐播放。要继续吗？,官方,
@@ -161,7 +161,7 @@
 2SrUdg,hash,Dolby Digital (AC3),Dolby Digital (AC3),Dolby Digital (AC3),官方,
 2TOEYd,hash,Failed to join Watch Together session.,无法加入“一起观看”会话。,无法加入“一起观看”会话。,官方,
 2XH9oW,hash,Back,返回,返回,官方,
-2cTnu0,hash,"To stream from this library (or any other library you have access to) remotely, you’ll need a Remote Watch Pass subscription. Lucky for you, getting one is easy.",要远程串流此媒体库（或你有权访问的任何其他媒体库），需要订阅 Remote Watch Pass。好消息是，订阅很简单。,要从这个资料库（或你有权访问的其他资料库）远程串流，需要订阅远程观看通行证。好消息是，开通很简单。,语言包,按本仓库术语表替换官方译法；中文习惯修正
+2cTnu0,hash,"To stream from this library (or any other library you have access to) remotely, you’ll need a Remote Watch Pass subscription. Lucky for you, getting one is easy.",要远程串流此媒体库（或你有权访问的任何其他媒体库），需要订阅 Remote Watch Pass。好消息是，订阅很简单。,要从这个媒体库（或你有权访问的其他媒体库）远程串流，需要订阅远程观看通行证。好消息是，开通很简单。,语言包,按本仓库术语表替换官方译法；中文习惯修正；术语统一
 2cVFDh,hash,Login with Amazon failed. Please try again later.,使用 Amazon 登录失败。请稍后再试。,使用 Amazon 登录失败。请稍后再试。,官方,
 2d1umz,hash,{resolution} (High),{resolution}（高）,{resolution}（高）,官方,
 2eesIQ,hash,Cancel All,全部取消,全部取消,官方,
@@ -197,7 +197,7 @@
 3S9gVk,hash,Summary,简介,简介,官方,
 3SPQCg,hash,Remove Profile Image,移除个人资料头像,移除个人资料头像,官方,
 3XjyxI,hash,History,历史,历史,官方,
-3YDi24,hash,(英文缺失),受管账户仅在使用你家庭中的账户登录时可用。你可以随意取名，并可对可访问的媒体设置限制。,受管账户仅在使用你家庭中的账户登录时可用。你可以随意取名，并可对可访问的媒体设置限制。,官方,
+3YDi24,hash,(英文缺失),受管账户仅在使用你家庭中的账户登录时可用。你可以随意取名，并可对可访问的媒体设置限制。,托管账号仅在使用你家庭中的账号登录时可用。你可以随意取名，并可对可访问的媒体设置限制。,语言包,术语统一
 3YGGWz,hash,Amazon authentication failed. Please try signing in again.,Amazon 身份验证失败。请重新登录。,Amazon 身份验证失败。请重新登录。,官方,
 3ZOkLU,hash,Live TV Direct Play,电视直播直接播放,电视直播直接播放,官方,
 3aSmwx,hash,Waiting for WiFi,等待 WiFi 连接,等待 Wi-Fi 连接,语言包,中文习惯修正
@@ -237,7 +237,7 @@
 4a+yKf,hash,Info,信息,信息,官方,
 4ctXSk,hash,Hide Spoilers,隐藏剧透,隐藏剧透,官方,
 4ejFkG,hash,Track Gain,,曲目增益,补译,已注入：改 defaultMessage（跨语言生效）
-4iqQJp,hash,"Enabling Live TV for this account requires access to a library. Enabling DVR will show all scheduled recordings, but this user will only be able to manage their own recordings.",为此账户启用电视直播需要有权访问某个媒体库。启用 DVR 后会显示所有已安排的录制，但此用户只能管理自己的录制。,为此账号启用直播电视需要先授予资料库访问权限。启用数字录像机后会显示所有已安排的录制，但此账号只能管理自己的录制。,语言包,按本仓库术语表替换官方译法
+4iqQJp,hash,"Enabling Live TV for this account requires access to a library. Enabling DVR will show all scheduled recordings, but this user will only be able to manage their own recordings.",为此账户启用电视直播需要有权访问某个媒体库。启用 DVR 后会显示所有已安排的录制，但此用户只能管理自己的录制。,为此账号启用直播电视需要先授予媒体库访问权限。启用数字录像机后会显示所有已安排的录制，但此账号只能管理自己的录制。,语言包,按本仓库术语表替换官方译法；术语统一
 4nd1ln,hash,Server is Offline,服务器已离线,服务器已离线,官方,
 4pPi1T,hash,Nothing to see here.,这里什么也没有。,这里什么也没有。,官方,
 4pbHEA,hash,Download Logs,下载日志,下载日志,官方,
@@ -322,7 +322,7 @@
 6zQ+dI,hash,Retry,重试,重试,官方,
 6zWb6v,hash,Admin.,管理员。,管理员。,官方,
 6zvQr1,hash,Up Next,接下来,接下来,官方,
-7+DhDF,hash,Library,媒体库,资料库,语言包,按本仓库术语表替换官方译法
+7+DhDF,hash,Library,媒体库,媒体库,语言包,按本仓库术语表替换官方译法；术语统一
 73U1RO,hash,Retry Downloads,重试下载,重试下载,官方,
 77SYiI,hash,Join,加入,加入,官方,
 78ZaKj,hash,Skip Recap,跳过前情提要,跳过前情提要,官方,
@@ -379,7 +379,7 @@
 89M9NB,hash,Downloads,下载,下载,官方,
 8Cqwzc,hash,Dolby Audio,杜比音频,杜比音频,官方,
 8Ezvvj,hash,Stop Playback,停止播放,停止播放,官方,
-8M7xKi,hash,Delete Managed Account,删除受管账户,删除受管账户,官方,
+8M7xKi,hash,Delete Managed Account,删除受管账户,删除托管账号,语言包,术语统一
 8MF+pj,hash,Stop in 15 Minutes,15 分钟后停止,15 分钟后停止,官方,
 8QiTfp,hash,No artwork found.,未找到艺术图。,未找到艺术图。,官方,
 8U3gwu,hash,Decline the libraries {user} shared with you,拒绝 {user} 与你共享的媒体库,拒绝 {user} 与你共享的媒体库,官方,
@@ -407,7 +407,7 @@
 98TKkC,hash,Plex Pass offer: activated.,Plex Pass 优惠：已激活。,Plex 通行证优惠：已激活。,语言包,中文习惯修正
 99XA+/,hash,(英文缺失),无法更新“同步观看状态和评分”设置。请稍后重试,无法更新“同步观看状态和评分”设置。请稍后重试,官方,
 9E2Oft,hash,Close,关闭,关闭,官方,
-9JlJtZ,hash,Delete Account,删除账户,删除账户,官方,
+9JlJtZ,hash,Delete Account,删除账户,删除账号,语言包,术语统一
 9K3u3L,hash,{resolution} (Medium),{resolution}（中）,{resolution}（中）,官方,
 9NQbCP,hash,15 seconds,15 秒,15 秒,官方,
 9Pa3i3,hash,Auto-Sync Subtitles,自动同步字幕,自动同步字幕,官方,
@@ -456,7 +456,7 @@ Account navigation menu item,semantic,Account,账号,账号,官方,
 Actor label,semantic,Actor,演员,演员,官方,
 Add to favorites action label,semantic,Add to Favorites,添加到收藏,添加到收藏,官方,
 Advertisement badge label,semantic,Ad,广告,广告,官方,
-AfhzB1,hash,"This is an account setting that applies to all Plex Media Servers you have access to.{break}{break}When you watch or rate a movie or show, Plex will store and sync the updated status for that item. Plex does not collect or store any information about where items are played, or whether status changes result from watching items or manually marking them watched. This feature does not collect or sync information about in-progress or partial viewings.{break}{break}Plex does not collect filenames or identifying information about what content is on any Plex Media Server, and individual user data is never shared with third parties.",这是适用于你有权访问的所有 Plex Media Server 的账户设置。{break}{break}当你观看或评分某部电影或剧集时，Plex 会存储并同步该项目的最新状态。Plex 不会收集或存储任何有关项目在何处播放的信息，也不会收集状态变更是源于观看项目还是手动标记为已观看的信息。此功能不会收集或同步有关正在观看或部分观看的信息。{break}{break}Plex 不会收集文件名或有关任何 Plex Media Server 上有哪些内容的识别信息，个人用户数据也绝不会与第三方共享。,这是适用于你有权访问的所有 Plex Media Server 的账户设置。{break}{break}当你观看或评分某部电影或剧集时，Plex 会存储并同步该项目的最新状态。Plex 不会收集或存储任何有关项目在何处播放的信息，也不会收集状态变更是源于观看项目还是手动标记为已观看的信息。此功能不会收集或同步有关正在观看或部分观看的信息。{break}{break}Plex 不会收集文件名或有关任何 Plex Media Server 上有哪些内容的识别信息，个人用户数据也绝不会与第三方共享。,官方,
+AfhzB1,hash,"This is an account setting that applies to all Plex Media Servers you have access to.{break}{break}When you watch or rate a movie or show, Plex will store and sync the updated status for that item. Plex does not collect or store any information about where items are played, or whether status changes result from watching items or manually marking them watched. This feature does not collect or sync information about in-progress or partial viewings.{break}{break}Plex does not collect filenames or identifying information about what content is on any Plex Media Server, and individual user data is never shared with third parties.",这是适用于你有权访问的所有 Plex Media Server 的账户设置。{break}{break}当你观看或评分某部电影或剧集时，Plex 会存储并同步该项目的最新状态。Plex 不会收集或存储任何有关项目在何处播放的信息，也不会收集状态变更是源于观看项目还是手动标记为已观看的信息。此功能不会收集或同步有关正在观看或部分观看的信息。{break}{break}Plex 不会收集文件名或有关任何 Plex Media Server 上有哪些内容的识别信息，个人用户数据也绝不会与第三方共享。,这是适用于你有权访问的所有 Plex Media Server 的账号设置。{break}{break}当你观看或评分某部电影或剧集时，Plex 会存储并同步该项目的最新状态。Plex 不会收集或存储任何有关项目在何处播放的信息，也不会收集状态变更是源于观看项目还是手动标记为已观看的信息。此功能不会收集或同步有关正在观看或部分观看的信息。{break}{break}Plex 不会收集文件名或有关任何 Plex Media Server 上有哪些内容的识别信息，个人用户数据也绝不会与第三方共享。,语言包,术语统一
 AhMGnA,hash,Normal,正常,正常,官方,
 AhtLEj,hash,The app closed unexpectedly,应用意外关闭,应用意外关闭,官方,
 Airing date label,semantic,{formattedDate} at {formattedTime},{formattedDate} {formattedTime},{formattedDate} {formattedTime},格式修正,
@@ -520,7 +520,7 @@ Bg0koS,hash,Write your review here,在此写下你的评价,在此写下你的�
 BhR4i7,hash,Your previous rental is still being processed. Please wait a moment before trying again.,你之前的租借仍在处理中，请稍等片刻再试。,你之前的租借仍在处理中，请稍等片刻再试。,官方,
 Bk6VZ5,hash,Stop,停止,停止,官方,
 Blocked Account navigation menu item,semantic,Blocked Accounts,已屏蔽的账号,已拉黑的账号,语言包,按本仓库术语表替换官方译法
-Bn+++K,hash,This account has 2FA enabled. Please sign in using your Plex account and then link the authorization provider.,此账户已启用两步验证。请使用你的 Plex 账户登录，然后关联授权提供方。,此账户已启用两步验证。请使用你的 Plex 账户登录，然后关联授权提供方。,官方,
+Bn+++K,hash,This account has 2FA enabled. Please sign in using your Plex account and then link the authorization provider.,此账户已启用两步验证。请使用你的 Plex 账户登录，然后关联授权提供方。,此账号已启用两步验证。请使用你的 Plex 账号登录，然后关联授权提供方。,语言包,术语统一
 BnsYvZ,hash,Got it,知道了,知道了,官方,
 Bp6emP,hash,Album,专辑,专辑,官方,
 BrgVMp,hash,Skip Commercials,跳过广告,跳过广告,官方,
@@ -546,7 +546,7 @@ CEEcJO,hash,Captured Time,拍摄时间,拍摄时间,官方,
 CEZ/rg,hash,{showTitle} • Season {seasonNumber},{showTitle} • 第 {seasonNumber} 季,{showTitle} • 第 {seasonNumber} 季,官方,
 CGjok/,hash,Clear search,清除搜索,清除搜索,官方,
 CHFQdR,hash,Done!,完成！,完成！,官方,
-CJqKGe,hash,Watchlist,待看清单,关注列表,语言包,按本仓库术语表替换官方译法
+CJqKGe,hash,Watchlist,待看清单,待看清单,语言包,按本仓库术语表替换官方译法；术语统一
 CLABo0,hash,Settings,设置,设置,官方,
 CNYdTp,hash,"Looks like you don’t have access to any supported libraries. Check out the Plex support forums to learn how to create your own server, or add libraries to your server.",看起来你无权访问任何受支持的媒体库。请查看 Plex 支持论坛，了解如何创建自己的服务器，或向服务器添加媒体库。,看起来你无权访问任何受支持的媒体库。请查看 Plex 支持论坛，了解如何创建自己的服务器，或向服务器添加媒体库。,官方,
 CNzt4B,hash,{contentType} · {field},{contentType} · {field},{contentType} · {field},官方,
@@ -600,7 +600,7 @@ Custom list comments tab title with count,semantic,Comments ({count}),评论（{
 Custom list comments zero state message,semantic,Be the first to share your thoughts.,来发表第一条看法吧。,来发表第一条看法吧。,官方,
 Custom list comments zero state title,semantic,No Comments Yet,暂无评论,暂无评论,官方,
 CwSHcZ,hash,Music,音乐,音乐,官方,
-CxqlmA,hash,Upgrade your account,升级你的账户,升级账户,语言包,中文习惯修正
+CxqlmA,hash,Upgrade your account,升级你的账户,升级账号,语言包,中文习惯修正；术语统一
 Cz/AXL,hash,25 seconds,25 秒,25 秒,官方,
 D/Xdzj,hash,Manual,手动,手动,官方,
 D06i69,hash,Audio,音频,音频,官方,
@@ -622,7 +622,7 @@ DRyLRw,hash,Browse Other People’s Lists,浏览其他人的列表,浏览其他�
 DTk4ou,hash,A title is required,标题为必填项,标题为必填项,官方,
 DUobGS,hash,Width,宽度,宽度,官方,
 DUyCQW,hash,Purchases Restored,已恢复购买,已恢复购买,官方,
-DXth77,hash,Library,媒体库,资料库,语言包,按本仓库术语表替换官方译法
+DXth77,hash,Library,媒体库,媒体库,语言包,按本仓库术语表替换官方译法；术语统一
 DYwYKi,hash,Recents,最近,最近,官方,
 Default search screen title,semantic,Type your search,输入搜索内容,输入搜索内容,官方,
 Default search screen title with recent searches,semantic,Recent Searches,最近搜索,最近搜索,官方,
@@ -686,8 +686,8 @@ EiuUND,hash,Upgrade,升级,升级,官方,
 EjR+RM,hash,Not connected,未连接,未连接,官方,
 ElEcn8,hash,Repeat all,全部重复,列表循环,语言包,中文习惯修正
 Empty playlist subtitle,semantic,There are no items in this playlist,此播放列表中没有项目,此播放列表中没有项目,官方,
-EnhN25,hash,Manage Account,管理账户,管理账户,官方,
-EodamW,hash,"Are you sure you want to remove {username} from your Plex home?{break}{break}Their Plex account will not be deleted, and they keep access to the {count, plural, one {library} other {libraries}} you share with them. You can change that in Library Access.","确定要将 {username} 从你的 Plex Home 中移除吗？{break}{break}对方的 Plex 账户不会被删除，仍可访问你与其共享的{count, plural, other {媒体库}}。你可以在“媒体库访问权限”中更改。","确定要将 {username} 从你的 Plex 家庭中移除吗？{break}{break}对方的 Plex 账户不会被删除，仍可访问你与其共享的{count, plural, other {媒体库}}。你可以在“媒体库访问权限”中更改。",语言包,中文习惯修正
+EnhN25,hash,Manage Account,管理账户,管理账号,语言包,术语统一
+EodamW,hash,"Are you sure you want to remove {username} from your Plex home?{break}{break}Their Plex account will not be deleted, and they keep access to the {count, plural, one {library} other {libraries}} you share with them. You can change that in Library Access.","确定要将 {username} 从你的 Plex Home 中移除吗？{break}{break}对方的 Plex 账户不会被删除，仍可访问你与其共享的{count, plural, other {媒体库}}。你可以在“媒体库访问权限”中更改。","确定要将 {username} 从你的 Plex 家庭中移除吗？{break}{break}对方的 Plex 账号不会被删除，仍可访问你与其共享的{count, plural, other {媒体库}}。你可以在“媒体库访问权限”中更改。",语言包,中文习惯修正；术语统一
 Eot1X9,hash,Medium Gray,中灰色,中灰色,官方,
 EpEY6G,hash,Show how loud the track is along the progress bar.,在进度条上显示曲目的响度。,在进度条上显示曲目的响度。,官方,
 Epi5CW,hash,Could not fetch products. Error code {errorCode},无法获取商品。错误代码：{errorCode},无法获取商品。错误代码：{errorCode},官方,
@@ -701,8 +701,8 @@ EqvDey,hash,Clear,清除,清除,官方,
 Eu9Edi,hash,Opens library,打开媒体库,打开媒体库,官方,
 Extras list title (music),semantic,Extras,花絮,额外内容,冲突决议,与另一条目共用字符串，统一取此译法
 F+pPYa,hash,An error occurred while trying to sign in.,尝试登录时出错。,尝试登录时出错。,官方,
-F/9wab,hash,Media Libraries,媒体库,资料库,语言包,按本仓库术语表替换官方译法
-F1p4Rl,hash,Remove Managed Account,移除受管账户,移除受管账户,官方,
+F/9wab,hash,Media Libraries,媒体库,媒体库,语言包,按本仓库术语表替换官方译法；术语统一
+F1p4Rl,hash,Remove Managed Account,移除受管账户,移除托管账号,语言包,术语统一
 F2P+tK,hash,Scanning,正在扫描,正在扫描,官方,
 F8XpUY,hash,(英文缺失),你似乎已离线。,你似乎已离线。,官方,
 F9EEMS,hash,{show} · S{season} · E{episode},{show} · S{season} · E{episode},{show} · 第 {season} 季 · 第 {episode} 集,语言包,中文习惯修正
@@ -770,7 +770,7 @@ GdIJg2,hash,Boost the dialog of the selected audio stream.,增强所选音频流
 GdNBU6,hash,Conversions,转换,转换,官方,
 Generic shuffle action label,semantic,Shuffle,随机播放,随机播放,官方,
 Genre search result label,semantic,Genre,类型,类型,官方,
-Gg0lR0,hash,Are you sure you want to delete the managed account {username}?{break}{break}This process can not be undone.,确定要删除受管账户 {username} 吗？{break}{break}此操作无法撤销。,确定要删除受管账户 {username} 吗？{break}{break}此操作无法撤销。,官方,
+Gg0lR0,hash,Are you sure you want to delete the managed account {username}?{break}{break}This process can not be undone.,确定要删除受管账户 {username} 吗？{break}{break}此操作无法撤销。,确定要删除托管账号 {username} 吗？{break}{break}此操作无法撤销。,语言包,术语统一
 Gjr6f6,hash,Fit,,适应屏幕,语言包,已注入：改 defaultMessage（跨语言生效）；中文习惯修正
 Gn2Q/L,hash,Double tap to change the category,双击以更改类别,双击以更改类别,官方,
 Gn9K7n,hash,Automatic,自动,自动,官方,
@@ -803,7 +803,7 @@ HR8LRH,hash,TV Guide time changed to {time},电视节目单时间已更改为 {t
 HSysjn,hash,Paste URL,粘贴 URL,粘贴 URL,官方,
 HT+d3A,hash,Playing From,播放来源,播放来源,官方,
 HTK59k,hash,Watch Download,观看下载内容,观看下载内容,官方,
-HVEaSs,hash,You must sign in to delete your account. Once sign in is complete your account will immediately be deleted.,你必须登录才能删除账户。登录完成后，你的账户将立即被删除。,你必须登录才能删除账户。登录完成后，你的账户将立即被删除。,官方,
+HVEaSs,hash,You must sign in to delete your account. Once sign in is complete your account will immediately be deleted.,你必须登录才能删除账户。登录完成后，你的账户将立即被删除。,你必须登录才能删除账号。登录完成后，你的账号将立即被删除。,语言包,术语统一
 HVyUNK,hash,Initializing downloads,正在初始化下载,正在初始化下载,官方,
 HY2H0q,hash,Container,容器,容器,官方,
 HjhjIQ,hash,Skip Previous,跳到上一个,跳到上一个,官方,
@@ -862,7 +862,7 @@ J5fc8d,hash,Save,保存,保存,官方,
 JD2TBn,hash,Seek Forward Time,快进时长,快进时长,官方,
 JDC7fh,hash,Remove {title},移除 {title},移除 {title},官方,
 JHd683,hash,Improved Sidebar,改进的侧边栏,改进的侧边栏,官方,
-JIZ/Dd,hash,Sign In or Create an Account,登录或创建账户,登录或创建账户,官方,
+JIZ/Dd,hash,Sign In or Create an Account,登录或创建账户,登录或创建账号,语言包,术语统一
 JJ8D6e,hash,Recommended,推荐,推荐,官方,
 JQ8wQH,hash,Reorder,重新排序,重新排序,官方,
 JQEmYV,hash,An error occurred when trying to save this image.,尝试保存此图片时出错。,尝试保存此图片时出错。,官方,
@@ -887,7 +887,7 @@ K+Z3C6,hash,Large,大,大,官方,
 K+gl0/,hash,You need a Plex Pass to use Downloads,你需要 Plex Pass 才能使用下载功能,你需要 Plex 通行证才能使用下载功能,语言包,中文习惯修正
 K+i5wv,hash,No items to download,没有可下载的项目,没有可下载的项目,官方,
 K1igqN,hash,Download Actions,下载操作,下载操作,官方,
-K3rf79,hash,Enabling this option will allow this user to access Live TV streams. It requires a library on the Plex Media Server that has DVR configured to be shared with the user,启用此选项后，此用户就能访问电视直播流。这需要将 Plex Media Server 上已配置 DVR 的媒体库共享给该用户,启用此选项将允许此用户收看直播电视。需要在服务器上配置好数字录像机，并把资料库共享给此用户。,语言包,按本仓库术语表替换官方译法
+K3rf79,hash,Enabling this option will allow this user to access Live TV streams. It requires a library on the Plex Media Server that has DVR configured to be shared with the user,启用此选项后，此用户就能访问电视直播流。这需要将 Plex Media Server 上已配置 DVR 的媒体库共享给该用户,启用此选项将允许此用户收看直播电视。需要在服务器上配置好数字录像机，并把媒体库共享给此用户。,语言包,按本仓库术语表替换官方译法；术语统一
 K45eVn,hash,Back,返回,返回,官方,
 K4YtEK,hash,Gapless Playback,无缝播放,无缝播放,官方,
 K51zXl,hash,Play History,播放历史记录,播放历史,语言包,按本仓库术语表替换官方译法
@@ -903,7 +903,7 @@ KRG9v+,hash,Discussions,讨论,讨论,官方,
 KSBPEU,hash,Local,本地,本地,官方,
 KUI+re,hash,You have no content currently downloaded.,你目前没有已下载的内容。,你目前没有已下载的内容。,官方,
 KY480W,hash,Go Home,返回首页,返回主页,语言包,按本仓库术语表替换官方译法
-KbnxiD,hash,Plex home allows you to create a group of family and friends who share devices in the same home and manage access to media on a per-account basis.,Plex Home 可让你创建一个由家人和朋友组成的群组，让大家共用同一住所内的设备，并按账户管理媒体的访问权限。,Plex 家庭可让你创建一个由家人和朋友组成的群组，让大家共用同一住所内的设备，并按账户管理媒体的访问权限。,语言包,中文习惯修正
+KbnxiD,hash,Plex home allows you to create a group of family and friends who share devices in the same home and manage access to media on a per-account basis.,Plex Home 可让你创建一个由家人和朋友组成的群组，让大家共用同一住所内的设备，并按账户管理媒体的访问权限。,Plex 家庭可让你创建一个由家人和朋友组成的群组，让大家共用同一住所内的设备，并按账号管理媒体的访问权限。,语言包,中文习惯修正；术语统一
 Kd0xFW,hash,On All TV Shows,所有剧集,所有剧集,官方,
 KdaikT,hash,Movies,电影,电影,官方,
 KemE4C,hash,"{count, plural, one {Cancel Download} other {Cancel Downloads}}","{count, plural, other {取消下载}}","{count, plural, other {取消下载}}",官方,
@@ -944,7 +944,7 @@ LbAGIz,hash,Remove,移除,移除,官方,
 Lcwa0d,hash,App Icon,应用图标,应用图标,官方,
 LegaIK,hash,Review may contain spoilers,评价可能含有剧透,影评可能包含剧透,语言包,按本仓库术语表替换官方译法
 LfhdtR,hash,Remote Connection,远程连接,远程连接,官方,
-Library fallback title,semantic,Library,媒体库,资料库,语言包,按本仓库术语表替换官方译法
+Library fallback title,semantic,Library,媒体库,媒体库,语言包,按本仓库术语表替换官方译法；术语统一
 Library filters zero state description with filters applied,semantic,Change your filter to get different results,更改筛选条件以获得不同的结果,更改筛选条件以获得不同的结果,官方,
 Library zero state description,semantic,Your library is empty,你的媒体库是空的,你的媒体库是空的,官方,
 Library zero state title,semantic,No Results,无结果,暂无结果,语言包,按本仓库术语表替换官方译法
@@ -980,7 +980,7 @@ LwbBJ8,hash,Rate,评分,评分,官方,
 Lyric music video (video extra) label,semantic,Lyric Music Video,歌词音乐视频,带歌词的音乐视频,语言包,按本仓库术语表替换官方译法
 M+G7CH,hash,Slideshow Settings,幻灯片放映设置,幻灯片放映设置,官方,
 M+voi3,hash,Paused,已暂停,已暂停,官方,
-M0rhVJ,hash,Libraries,媒体库,资料库,语言包,按本仓库术语表替换官方译法
+M0rhVJ,hash,Libraries,媒体库,媒体库,语言包,按本仓库术语表替换官方译法；术语统一
 M0uR3z,hash,{serverName} is Currently Unavailable,{serverName} 当前不可用,{serverName} 目前无法使用,语言包,按本仓库术语表替换官方译法；中文习惯修正
 M1UoLR,hash,Try Again,重试,重试,官方,
 M1cIpk,hash,Search,搜索,搜索,官方,
@@ -1036,7 +1036,7 @@ Music styles list title,semantic,Styles,风格,风格,官方,
 Music video (video extra) label,semantic,Music Video,音乐视频,音乐视频,官方,
 MuslXi,hash,Allow Live TV and DVR access,允许访问电视直播和 DVR,允许访问直播电视和数字录像机,语言包,按本仓库术语表替换官方译法
 Muted Users navigation menu item,semantic,Muted Users,已静音用户,已静音用户,官方,
-My libraries navigation menu item,semantic,Libraries,媒体库,资料库,语言包,按本仓库术语表替换官方译法
+My libraries navigation menu item,semantic,Libraries,媒体库,媒体库,语言包,按本仓库术语表替换官方译法；术语统一
 My lists navigation menu item,semantic,My Lists,我的列表,我的列表,官方,
 MycQ40,hash,Annual,年度,按年,语言包,按本仓库术语表替换官方译法
 N/sqJR,hash,Admin,管理员,管理员,官方,
@@ -1052,7 +1052,7 @@ NKXfH3,hash,Repeat one,重复一项,单曲循环,语言包,按本仓库术语表
 NP908z,hash,Write your Discussion title here,在此输入讨论标题,在此输入讨论标题,官方,
 NQB5lZ,hash,An error occurred while navigating to the item.,跳转到该项目时出错。,跳转到该项目时出错。,官方,
 NR6SWK,hash,{startTime} - {endTime},{startTime} - {endTime},{startTime} - {endTime},官方,
-NRxHyV,hash,Disable Guest Account,停用访客账户,停用访客账户,官方,
+NRxHyV,hash,Disable Guest Account,停用访客账户,停用访客账号,语言包,术语统一
 NUJn8O,hash,Watch State and Ratings Sync enabled,已启用观看状态和评分同步,已启用观看状态和评分同步,官方,
 NX6h0Y,hash,This Watch Together session has ended.,这个“一起观看”会话已结束。,这个“一起观看”会话已结束。,官方,
 NZwnan,hash,Follow People,关注用户,关注用户,官方,
@@ -1121,7 +1121,7 @@ PID3O/,hash,Sonic Analysis,声音分析,声音分析,官方,
 PIpZJs,hash,Something went wrong when saving notification settings,保存通知设置时出了点问题,保存通知设置时出了点问题,官方,
 PKGjc3,hash,Dismiss,关闭,关闭,官方,
 PLWbKF,hash,Storage is Full,存储空间已满,存储空间已满,官方,
-PNcZbB,hash,(英文缺失),无法创建受管账户，请重试。,无法创建受管账户，请重试。,官方,
+PNcZbB,hash,(英文缺失),无法创建受管账户，请重试。,无法创建托管账号，请重试。,语言包,术语统一
 PRBG8B,hash,{serverName} • {status},{serverName} • {status},{serverName} • {status},官方,
 PSr9Pa,hash,Remove PIN,移除 PIN 码,移除 PIN 码,官方,
 PVdKXZ,hash,Processing Download...,正在处理下载…,正在处理下载…,官方,
@@ -1171,7 +1171,7 @@ QELjfV,hash,(英文缺失),服务器找不到此文件。文件可能已被移�
 QHEpRS,hash,Report,报告错误,举报,语言包,按本仓库术语表替换官方译法
 QL/Vd5,hash,On Same Network as Server,与服务器在同一网络,与服务器处于同一网络时,语言包,按本仓库术语表替换官方译法
 QMDqlC,hash,Continue with Apple,使用 Apple 继续,使用 Apple 继续,官方,
-QNUTdD,hash,Enable Guest Account,启用访客账户,启用访客账户,官方,
+QNUTdD,hash,Enable Guest Account,启用访客账户,启用访客账号,语言包,术语统一
 QPXKq/,hash,Lost the connection to {deviceName}.,与 {deviceName} 的连接已断开。,与 {deviceName} 的连接已断开。,官方,
 QPuRWC,hash,Next Player,新版播放器,新版播放器,官方,
 QT8ghE,hash,"Delete ""{title}""?",删除“{title}”？,删除“{title}”？,官方,
@@ -1224,7 +1224,7 @@ RfHtx9,hash,Quality,画质,质量,语言包,按本仓库术语表替换官方译
 RfO8di,hash,"Exclude {count, plural, one {# rating} other {# ratings}}.","排除 {count, plural, other {# 个分级}}。","排除 {count, plural, other {# 个分级}}。",官方,
 Rgd/ys,hash,Report Error,报告错误,报告错误,官方,
 RmH/G1,hash,Relay Connection,中继连接,中继连接,官方,
-RndMGl,hash,(英文缺失),无法停用访客账户，请重试。,无法停用访客账户，请重试。,官方,
+RndMGl,hash,(英文缺失),无法停用访客账户，请重试。,无法停用访客账号，请重试。,语言包,术语统一
 RoQyC2,hash,Music listening and curation,音乐收听与管理,音乐收听与管理,官方,
 RoTNLv,hash,"Stream over 50,000 free titles on demand","点播 50,000 多部免费影视内容","点播 50,000 多部免费影视内容",官方,
 Roakp5,hash,"{values}, {count, plural, one {# more} other {# more}}","{values}，另有 {count, plural, other {# 项}}","{values}，另有 {count, plural, other {# 项}}",官方,
@@ -1237,14 +1237,14 @@ RzWq0S,hash,Keep swiping!,继续滑动！,继续滑动！,官方,
 S+WDhS,hash,Cancel Download,取消下载,取消下载,官方,
 S+d44n,hash,Update available.,有可用更新。,有可用更新。,官方,
 S7uB2u,hash,{field}: {value},{field}：{value},{field}：{value},格式修正,
-S96MCQ,hash,"By creating an account or continuing to use a Plex application, website, or software, you acknowledge and agree that you have accepted the {TermsLink} and have reviewed the {PrivacyLink}",创建账户或继续使用 Plex 应用程序、网站或软件，即表示您确认并同意您已接受 {TermsLink}，并已查阅 {PrivacyLink},创建账户或继续使用 Plex 应用程序、网站或软件，即表示你确认并同意你已接受 {TermsLink}，并已查阅 {PrivacyLink},语言包,中文习惯修正
+S96MCQ,hash,"By creating an account or continuing to use a Plex application, website, or software, you acknowledge and agree that you have accepted the {TermsLink} and have reviewed the {PrivacyLink}",创建账户或继续使用 Plex 应用程序、网站或软件，即表示您确认并同意您已接受 {TermsLink}，并已查阅 {PrivacyLink},创建账号或继续使用 Plex 应用程序、网站或软件，即表示你确认并同意你已接受 {TermsLink}，并已查阅 {PrivacyLink},语言包,中文习惯修正；术语统一
 SA2Tc+,hash,Moving Offline Data,正在移动离线数据,正在移动离线数据,官方,
 SCG8pn,hash,Maximum characters reached,已达到字数上限,已达到字数上限,官方,
 SFvsnL,hash,My Services,我的服务,我的服务,官方,
 SKQUTW,hash,Next,下一步,下一个,语言包,按本仓库术语表替换官方译法
 SLjQ4G,hash,"An update is available, please update manually.",有可用更新，请手动更新。,有可用更新，请手动更新。,官方,
 SOHrFr,hash,An error occurred while canceling the subscription.,取消订阅时出错。,取消订阅时出错。,官方,
-SPa8QO,hash,Remove Managed Account,移除受管账户,移除受管账户,官方,
+SPa8QO,hash,Remove Managed Account,移除受管账户,移除托管账号,语言包,术语统一
 SQ8Cb3,hash,Yes,是,是,官方,
 SS4A1b,hash,Bandwidth,带宽,带宽,官方,
 SWnIZv,hash,{space} Free,{space} 可用,{space} 可用,官方,
@@ -1290,7 +1290,7 @@ Shuffle show action label,semantic,Shuffle Show,随机播放剧集,随机播放�
 Sign in user navigation menu item,semantic,Sign In,登录,登录,官方,
 Sign out user navigation menu item,semantic,Sign Out,退出登录,退出登录,官方,
 Single Live TV episode recording badge accessibility label,semantic,Recording episode,正在录制单集,正在录制单集,官方,
-Sk27y7,hash,All Libraries,所有媒体库,所有资料库,语言包,按本仓库术语表替换官方译法
+Sk27y7,hash,All Libraries,所有媒体库,所有媒体库,语言包,按本仓库术语表替换官方译法；术语统一
 Smart playlist/collection badge accessibility label,semantic,Smart,智能,智能,官方,
 Smq746,hash,Something went wrong. Please try again.,出了点问题，请再试一次。,出了点问题，请再试一次。,官方,
 Sonic match tile subtitle,semantic,{percent}%,{percent}%,{percent}%,官方,
@@ -1378,7 +1378,7 @@ UVhM3W,hash,{value} kHz,,{value} 千赫,语言包,已注入：单位译为中文
 UYXgj0,hash,Duration,时长,时长,官方,
 UZnd5A,hash,Off,关闭,关,语言包,按本仓库术语表替换官方译法
 UdoF7Y,hash,Something went wrong. Try again later.,出错了。请稍后重试。,出错了。请稍后重试。,官方,
-Ugzl7k,hash,My Account,我的账户,我的账户,官方,
+Ugzl7k,hash,My Account,我的账户,我的账号,语言包,术语统一
 UjcTvJ,hash,"Payment will be charged to your Play Store account after you confirm the purchase. Your subscription will automatically renew unless it is turned off at least 24 hours before the end of the period. Your account will be charged for renewal within 24-hours prior to the end of the current period at the price listed below. Your subscription can be managed from the Account Settings section of the Play Store. For more information, please check our Privacy Policy and Terms of Service.",确认购买后，款项将从您的 Play Store 账户中扣除。除非在当前订阅周期结束前至少 24 小时关闭自动续订，否则您的订阅将自动续订。续订费用将在当前订阅周期结束前 24 小时内，按下方所列价格从您的账户中扣除。您可以在 Play Store 的“账户设置”部分管理订阅。如需了解更多信息，请查看我们的《隐私政策》和《服务条款》。,确认购买后，款项将从你的 Play Store 账户中扣除。除非在当前订阅周期结束前至少 24 小时关闭自动续订，否则你的订阅将自动续订。续订费用将在当前订阅周期结束前 24 小时内，按下方所列价格从你的账户中扣除。你可以在 Play Store 的“账户设置”部分管理订阅。如需了解更多信息，请查看我们的《隐私政策》和《服务条款》。,语言包,中文习惯修正
 UjgX+p,hash,Invite Friends,邀请好友,邀请好友,官方,
 Um8S50,hash,Get ratings and reviews from friends you trust,获取你信任的好友的评分和评价,获取你信任的好友的评分和评价,官方,
@@ -1427,7 +1427,7 @@ Vq1U8p,hash,Sign in with Apple failed. Please try again later.,通过 Apple 登�
 VtBMOe,hash,Negative values show the subtitle earlier. Hold OK to reset.,负值会让字幕提前显示。按住 OK 键可重置。,负值会让字幕提前显示。按住 OK 键可重置。,官方,
 VvUS9P,hash,Original Title,原始标题,原始标题,官方,
 Vvd6Oy,hash,More Options,更多选项,更多选项,官方,
-VvuXm9,hash,Libraries,媒体库,资料库,语言包,按本仓库术语表替换官方译法
+VvuXm9,hash,Libraries,媒体库,媒体库,语言包,按本仓库术语表替换官方译法；术语统一
 VxdmLy,hash,Display Mode,显示模式,显示模式,官方,
 VyqMUX,hash,Remix,混音专辑,混音专辑,官方,
 W1ARp5,hash,Step forward 30 seconds,快进 30 秒,快进 30 秒,官方,
@@ -1463,7 +1463,7 @@ Watch from start of movie or episode action label,semantic,Restart,从头播放,
 Watch now action label,semantic,Watch Now,立即观看,立即观看,官方,
 Watch version action label,semantic,Watch Version,观看版本,观看版本,官方,
 Watched badge accessibility label,semantic,Watched,已观看,已观看,官方,
-Watchlist navigation menu item,semantic,Watchlist,待看清单,关注列表,语言包,按本仓库术语表替换官方译法
+Watchlist navigation menu item,semantic,Watchlist,待看清单,待看清单,语言包,按本仓库术语表替换官方译法；术语统一
 WbM/OG,hash,Sign in as {user} to take action on this notification,以 {user} 身份登录，即可对此通知执行操作,以 {user} 身份登录，即可对此通知执行操作,官方,
 WbVtTi,hash,Older Kid,大龄儿童,大龄儿童,语言包,按本仓库术语表替换官方译法；中文习惯修正
 WcSbtt,hash,Use the style from Apple TV Settings > Accessibility > Subtitles and Captioning. Turn off to set it here.,使用 Apple TV 中“设置”>“辅助功能”>“字幕与说明文字”里的样式。关闭后可在此处设置。,使用 Apple TV 中“设置”>“辅助功能”>“字幕与说明文字”里的样式。关闭后可在此处设置。,官方,
@@ -1522,7 +1522,7 @@ Xq8wHs,hash,Sign up,注册,注册,官方,
 Xr7F78,hash,Manage,管理,管理,官方,
 XrCu3/,hash,Plex Live TV Sync Complete,Plex 电视直播同步完成,Plex 电视直播同步完成,官方,
 Xwemxw,hash,{artist} · {album},{artist} · {album},{artist} · {album},官方,
-XxImZN,hash,Add to Watchlist,添加到待看清单,添加到关注列表,语言包,按本仓库术语表替换官方译法
+XxImZN,hash,Add to Watchlist,添加到待看清单,添加到待看清单,语言包,按本仓库术语表替换官方译法；术语统一
 Y06yON,hash,You have no content currently downloading.,当前没有正在下载的内容。,当前没有正在下载的内容。,官方,
 Y0agW0,hash,{bitrate} (About {usage} per hour),{bitrate}（每小时约 {usage}）,{bitrate}（每小时约 {usage}）,官方,
 Y1AvOm,hash,{name} skipped,{name} 已跳过,{name} 已跳过,官方,
@@ -1547,7 +1547,7 @@ YO1Yhp,hash,Off,关闭,关,语言包,按本仓库术语表替换官方译法
 YOily3,hash,Common Sense Media Says,Common Sense Media 评价,Common Sense Media 评价,官方,
 YQLnn9,hash,Try Again,重试,重试,官方,
 YQT2tK,hash,Remote,远程,远程,官方,
-YT59OA,hash,"By creating an account or continuing to use a Plex application, website, or software, you acknowledge and agree that you have accepted the Terms of Service and have reviewed the Privacy Policy",创建账户或继续使用 Plex 应用、网站或软件，即表示您知悉并同意：您已接受服务条款，并已查阅隐私政策,创建账户或继续使用 Plex 应用、网站或软件，即表示你知悉并同意：你已接受服务条款，并已查阅隐私政策,语言包,中文习惯修正
+YT59OA,hash,"By creating an account or continuing to use a Plex application, website, or software, you acknowledge and agree that you have accepted the Terms of Service and have reviewed the Privacy Policy",创建账户或继续使用 Plex 应用、网站或软件，即表示您知悉并同意：您已接受服务条款，并已查阅隐私政策,创建账号或继续使用 Plex 应用、网站或软件，即表示你知悉并同意：你已接受服务条款，并已查阅隐私政策,语言包,中文习惯修正；术语统一
 YUytQt,hash,Drag to reorder,拖动即可重新排序,拖动即可重新排序,官方,
 YV8Npw,hash,Enter a reason. Optional.,输入原因。选填。,输入原因。选填。,官方,
 YVkEz0,hash,Match...,匹配…,匹配…,官方,
@@ -1609,10 +1609,10 @@ a37CQo,hash,Red,红色,红色,官方,
 a3Ienl,hash,{tagName}. Currently selected. Press to Unselect.,{tagName}。当前已选中。按下可取消选择。,{tagName}。当前已选中。按下可取消选择。,官方,
 a5VNd9,hash,Visit this link in your browser and enter the code below,在浏览器中访问此链接，并输入下方的代码,在浏览器中访问此链接，并输入下方的代码,官方,
 a8WS4G,hash,Metadata Editing,元数据编辑,元数据编辑,官方,
-aEGo/p,hash,Are you sure you want to disable the guest account for your Plex home?,确定要停用 Plex Home 的访客账户吗？,确定要停用 Plex 家庭的访客账户吗？,语言包,中文习惯修正
+aEGo/p,hash,Are you sure you want to disable the guest account for your Plex home?,确定要停用 Plex Home 的访客账户吗？,确定要停用 Plex 家庭的访客账号吗？,语言包,中文习惯修正；术语统一
 aEVPom,hash,No Libraries Found,未找到媒体库,未找到媒体库,官方,
 aEy3cn,hash,Shows the time remaining,显示剩余时间,显示剩余时间,官方,
-aFG8pg,hash,Add to Library,添加到媒体库,添加到资料库,语言包,按本仓库术语表替换官方译法
+aFG8pg,hash,Add to Library,添加到媒体库,添加到媒体库,语言包,按本仓库术语表替换官方译法；术语统一
 aFvuV/,hash,Purchase timed out. Please wait a while before trying again. Error code {errorCode},购买超时。请稍等片刻再重试。错误代码：{errorCode},购买超时。请稍等片刻再重试。错误代码：{errorCode},官方,
 aIUr+D,hash,Play albums at a similar volume.,以相近的音量播放专辑。,以相近的音量播放专辑。,官方,
 aK0xBs,hash,Annual,年度,按年,语言包,按本仓库术语表替换官方译法
@@ -1653,7 +1653,7 @@ bGzO90,hash,Done,完成,完成,官方,
 bL5sxC,hash,Privacy Policy,隐私政策,隐私政策,官方,
 bM3Zt6,hash,Syncing Play State,正在同步播放状态,正在同步播放状态,官方,
 bNlgXv,hash,Invite,邀请,邀请,官方,
-bNzf3c,hash,This email is already associated with another Plex account. Please sign in with your existing account first.,此邮箱已与另一个 Plex 账户关联。请先使用你现有的账户登录。,此邮箱已与另一个 Plex 账户关联。请先使用你现有的账户登录。,官方,
+bNzf3c,hash,This email is already associated with another Plex account. Please sign in with your existing account first.,此邮箱已与另一个 Plex 账户关联。请先使用你现有的账户登录。,此邮箱已与另一个 Plex 账号关联。请先使用你现有的账号登录。,语言包,术语统一
 bONQCW,hash,Sign up,注册,注册,官方,
 bR7peV,hash,Choose your plan,选择你的订阅方案,选择你的订阅方案,官方,
 bTEy4o,hash,Subtitle Streams,字幕流,字幕流,官方,
@@ -1691,7 +1691,7 @@ cRrNNC,hash,I understand,我明白了,我明白了,官方,
 cTYKeW,hash,Confirm,确认,确认,官方,
 cUZA32,hash,Mobile Background,移动端背景,移动端背景,官方,
 cUd2c4,hash,"Server does not support this feature, please update.",服务器不支持此功能，请更新。,服务器不支持此功能，请更新。,官方,
-car75s,hash,Libraries,媒体库,资料库,语言包,按本仓库术语表替换官方译法
+car75s,hash,Libraries,媒体库,媒体库,语言包,按本仓库术语表替换官方译法；术语统一
 cblc9y,hash,"Keep tabs on what’s playing, who’s watching, and how your server is performing—all from your TV.",随时掌握正在播放的内容、谁在观看，以及服务器的运行状况——全都在你的电视上。,随时掌握正在播放的内容、谁在观看，以及服务器的运行状况——全都在你的电视上。,官方,
 cgXvM8,hash,You haven’t downloaded any movies yet.,你还没有下载任何电影。,你还没有下载任何电影。,官方,
 chgycg,hash,Something went wrong during syncing Plex Live TV Channels,同步 Plex 电视直播频道时出错,同步 Plex 电视直播频道时出错,官方,
@@ -1717,7 +1717,7 @@ dFfjYx,hash,Mixtape/Street,混音带/街头专辑,混音带/街头专辑,官方,
 dG8Xy1,hash,Subtitles,字幕,字幕,官方,
 dGy/Vx,hash,Est. Remaining Space: {space},预计剩余空间：{space},预计剩余空间：{space},官方,
 dHAjV2,hash,"{count, plural, one {Are you sure you want to delete this downloaded item? This action cannot be undone.} other {Are you sure you want to delete these downloaded items? This action cannot be undone.}}","{count, plural, other {确定要删除这些已下载的项目吗？此操作无法撤销。}}","{count, plural, other {确定要删除这些已下载的项目吗？此操作无法撤销。}}",官方,
-dHp15N,hash,Delete Account,删除账户,删除账户,官方,
+dHp15N,hash,Delete Account,删除账户,删除账号,语言包,术语统一
 dKr9Y4,hash,More actions,更多操作,更多,语言包,按本仓库术语表替换官方译法
 dL4OnG,hash,{title} server from {ownerName}. {statusMessage}.,{ownerName} 的服务器 {title}。{statusMessage}。,{ownerName} 的服务器 {title}。{statusMessage}。,官方,
 dMe/Ku,hash,(英文缺失),你已经浏览完所有作品了，太棒了！,你已经浏览完所有作品了，太棒了！,官方,
@@ -1777,7 +1777,7 @@ f8Xuta,hash,Audio,音频,音频,官方,
 f8hnGk,hash,People,人物,人物,官方,
 fA6Xa7,hash,"Get instant, anywhere access to thousands of free movies and shows, Live TV & your own media.",随时随地畅享数千部免费电影和剧集、电视直播以及你自己的媒体。,随时随地畅享数千部免费电影和剧集、电视直播以及你自己的媒体。,官方,
 fCWpNx,hash,Allow Live TV only,仅允许电视直播,仅允许访问直播电视,语言包,按本仓库术语表替换官方译法
-fD0wTw,hash,Movies & Shows in Media Libraries,媒体库中的电影和剧集,资料库中的电影和电视节目,语言包,按本仓库术语表替换官方译法
+fD0wTw,hash,Movies & Shows in Media Libraries,媒体库中的电影和剧集,媒体库中的电影和电视节目,语言包,按本仓库术语表替换官方译法；术语统一
 fFG9Gr,hash,Failed to change app icon,更改应用图标失败,更改应用图标失败,官方,
 fFzOVS,hash,Delete,删除,删除,官方,
 fI7ljp,hash,{title} on {server},{server} 上的 {title},{server} 上的 {title},官方,
@@ -1813,7 +1813,7 @@ gFBS7w,hash,You can change this setting at any time.,你可以随时更改此设
 gFbP88,hash,Why Age {age}+?,为什么适合 {age}+ 岁？,为什么适合 {age}+ 岁？,官方,
 gGyGIo,hash,(英文缺失),我看过这个,我看过这个,官方,
 gNEJT7,hash,Are you sure you want to retry all incomplete downloads for this show?,确定要重试此剧集所有未完成的下载吗？,确定要重试此剧集所有未完成的下载吗？,官方,
-gOJy8s,hash,Disable Guest Account,停用访客账户,停用访客账户,官方,
+gOJy8s,hash,Disable Guest Account,停用访客账户,停用访客账号,语言包,术语统一
 gORn+6,hash,Open AirPlay Route Picker,打开 AirPlay 路由选择器,选择 AirPlay 播放设备,语言包,中文习惯修正
 gRQBeQ,hash,User,用户,用户,官方,
 gUUR3L,hash,"If your Watchlist could say thank you, it would. Got time to add a few more?",你的待看清单要是会说话，肯定会说声谢谢。有空再多添加几部吗？,你的待看清单要是会说话，肯定会说声谢谢。有空再多添加几部吗？,官方,
@@ -1899,7 +1899,7 @@ ifFBiT,hash,Go Home,返回首页,返回主页,语言包,按本仓库术语表替
 igX0ah,hash,60 seconds,60 秒,60 秒,官方,
 igvNfI,hash,Channel added to Favorites,频道已添加到收藏,频道已添加到收藏,官方,
 ihQT7A,hash,Add custom artwork,添加自定义图片,添加自定义封面图,语言包,中文习惯修正
-iibroD,hash,Scan Library Files,扫描媒体库文件,扫描资料库文件,语言包,按本仓库术语表替换官方译法
+iibroD,hash,Scan Library Files,扫描媒体库文件,扫描媒体库文件,语言包,按本仓库术语表替换官方译法；术语统一
 ijBLCu,hash,Retry All,全部重试,全部重试,官方,
 ilm+z3,hash,Live TV,电视直播,直播电视,语言包,按本仓库术语表替换官方译法
 in4TQ3,hash,Choose between the next player and the previous one. Automatic follows what is rolled out to you. Takes effect on the next playback.,在新版播放器和旧版播放器之间选择。“自动”会跟随推送给你的版本。下次播放时生效。,在新版播放器和旧版播放器之间选择。“自动”会跟随推送给你的版本。下次播放时生效。,官方,
@@ -1925,7 +1925,7 @@ jUXxs+,hash,Remove Shared Libraries,移除共享媒体库,移除共享媒体库,
 jVy9q7,hash,{minutes} minutes,{minutes} 分钟,{minutes} 分钟,语言包,按本仓库术语表替换官方译法；中文习惯修正
 jXVslZ,hash,Connect To,连接到,连接到,官方,
 jYS2CJ,hash,Download the free Plex app for your mobile device to write reviews for{break}Movies and TV Shows as well as streaming straight to your phone and tablet.,下载适用于移动设备的免费 Plex 应用，为{break}电影和剧集撰写评价，还可以直接串流到手机和平板电脑。,下载适用于移动设备的免费 Plex 应用，为{break}电影和剧集撰写评价，还可以直接串流到手机和平板电脑。,官方,
-jZ5S5c,hash,(英文缺失),出于安全考虑，删除账户前，我们需要先验证你的身份。很遗憾，目前不支持你的身份验证方式，所以你需要访问我们的网站来完成此流程。,出于安全考虑，删除账户前，我们需要先验证你的身份。很遗憾，目前不支持你的身份验证方式，所以你需要访问我们的网站来完成此流程。,官方,
+jZ5S5c,hash,(英文缺失),出于安全考虑，删除账户前，我们需要先验证你的身份。很遗憾，目前不支持你的身份验证方式，所以你需要访问我们的网站来完成此流程。,出于安全考虑，删除账号前，我们需要先验证你的身份。很遗憾，目前不支持你的身份验证方式，所以你需要访问我们的网站来完成此流程。,语言包,术语统一
 jZBbd5,hash,Repeat one,重复一项,单曲循环,语言包,按本仓库术语表替换官方译法；中文习惯修正
 jcSVau,hash,Disabled,已停用,已禁用,语言包,按本仓库术语表替换官方译法
 jdLnAr,hash,Blended Light Yellow,混合浅黄色,混合浅黄色,官方,
@@ -1938,7 +1938,7 @@ jgw2ZW,hash,Remove {value} from {field},从 {field} 中移除 {value},从 {field
 jiHA6W,hash,"{count, plural, one {Download has been queued} other {# downloads have been queued}}","{count, plural, other {已将 # 个下载加入队列}}","{count, plural, other {已将 # 个下载加入队列}}",官方,
 jkKPpo,hash,Visit {link} for additional subscription options.,访问 {link} 了解更多订阅选项。,访问 {link} 了解更多订阅选项。,官方,
 jkSXou,hash,Are you sure you want to refresh the metadata for the filtered downloads?,确定要刷新已筛选下载项的元数据吗？,确定要刷新已筛选下载项的元数据吗？,官方,
-jpb3Z6,hash,All Libraries,所有媒体库,所有资料库,语言包,按本仓库术语表替换官方译法
+jpb3Z6,hash,All Libraries,所有媒体库,所有媒体库,语言包,按本仓库术语表替换官方译法；术语统一
 jqxdds,hash,Log in,登录,登录,官方,
 jtAJ6z,hash,Save,保存,保存,官方,
 k6oiK/,hash,Create Collection,创建合集,创建合集,官方,
@@ -1949,11 +1949,11 @@ kG7QK7,hash,Add a GIF,添加 GIF,添加 GIF,官方,
 kJ/zHS,hash,Open bulk download actions for failed items,打开失败项目的批量下载操作,打开失败项目的批量下载操作,官方,
 kJ78ih,hash,"Double tap, hold, and drag vertically to reorder favorite channels",双击并按住，然后上下拖动，即可重新排序收藏的频道,双击并按住，然后上下拖动，即可重新排序收藏的频道,官方,
 kMWRVa,hash,Copy JSON to clipboard,将 JSON 复制到剪贴板,将 JSON 复制到剪贴板,官方,
-kNvsfx,hash,(英文缺失),无法启用访客账户，请重试。,无法启用访客账户，请重试。,官方,
+kNvsfx,hash,(英文缺失),无法启用访客账户，请重试。,无法启用访客账号，请重试。,语言包,术语统一
 kO06w7,hash,No friends available to invite.,没有可邀请的好友。,没有可邀请的好友。,官方,
-kP+VzV,hash,Libraries,媒体库,资料库,语言包,按本仓库术语表替换官方译法
+kP+VzV,hash,Libraries,媒体库,媒体库,语言包,按本仓库术语表替换官方译法；术语统一
 kPJGfz,hash,File Unavailable,文件不可用,文件不可用,官方,
-kQIFP+,hash,Choose the libraries this account will have access to,选择此账户可访问的媒体库,选择此账户可访问的媒体库,官方,
+kQIFP+,hash,Choose the libraries this account will have access to,选择此账户可访问的媒体库,选择此账号可访问的媒体库,语言包,术语统一
 kR9wrU,hash,Play,播放,播放,官方,
 kRWBIZ,hash,Report a Problem,报告问题,报告问题,官方,
 kVG2/j,hash,More,更多,更多,官方,
@@ -1967,19 +1967,19 @@ kfiFrf,hash,30 seconds,30 秒,30 秒,官方,
 klHERj,hash,Hold to open,长按打开菜单,长按打开菜单,官方,
 km3uPo,hash,Plex Pass,Plex Pass,Plex 通行证,语言包,按本仓库术语表替换官方译法
 kmRO0w,hash,"You can search titles, people, genres and more...",你可以搜索作品、人物、类型等……,你可以搜索作品、人物、类型等……,官方,
-kmulVS,hash,"Watch live NFL games for free on Plex. Create an account to catch the kickoff, access thousands of free movies and shows, and discover everything that’s trending in streaming.",在 Plex 上免费观看 NFL 直播赛事。创建账户，赶上开球时刻，畅享数千部免费电影和剧集，发现流媒体中的热门内容。,在 Plex 上免费观看 NFL 直播赛事。创建账户，赶上开球时刻，畅享数千部免费电影和剧集，发现流媒体中的热门内容。,官方,
+kmulVS,hash,"Watch live NFL games for free on Plex. Create an account to catch the kickoff, access thousands of free movies and shows, and discover everything that’s trending in streaming.",在 Plex 上免费观看 NFL 直播赛事。创建账户，赶上开球时刻，畅享数千部免费电影和剧集，发现流媒体中的热门内容。,在 Plex 上免费观看 NFL 直播赛事。创建账号，赶上开球时刻，畅享数千部免费电影和剧集，发现流媒体中的热门内容。,语言包,术语统一
 knMYvp,hash,Retry,重试,重试,官方,
 kr4Uxi,hash,Playing,正在播放,正在播放,官方,
 ksxOrQ,hash,{source} → {output},{source} → {output},{source} → {output},官方,
 ktrOtW,hash,{bitrate} ~{estimatedSize} per hour,{bitrate}，每小时约 {estimatedSize},{bitrate}，每小时约 {estimatedSize},官方,
 kxSRkL,hash,No items in queue,队列中没有项目,队列中没有项目,官方,
 kxlF9R,hash,Watch,观看,观看,官方,
-l/AXCQ,hash,Error deleting managed account.,删除受管账户时出错。,删除受管账户时出错。,官方,
+l/AXCQ,hash,Error deleting managed account.,删除受管账户时出错。,删除托管账号时出错。,语言包,术语统一
 l/Vyhr,hash,"Unable to establish a direct connection to the media server, please ensure your device is able to connect to it without a relay connection.",无法与媒体服务器建立直接连接，请确保你的设备无需中继连接即可连接到该服务器。,无法与媒体服务器建立直接连接。请确保你的设备能直连该服务器，无需中继。,语言包,中文习惯修正
 l0gMld,hash,Shows,剧集,电视节目,语言包,按本仓库术语表替换官方译法
 l1808f,hash,Normal,正常,正常,官方,
 l74/6q,hash,Cancel,取消,取消,官方,
-l8InGv,hash,All Libraries,所有媒体库,所有资料库,语言包,按本仓库术语表替换官方译法
+l8InGv,hash,All Libraries,所有媒体库,所有媒体库,语言包,按本仓库术语表替换官方译法；术语统一
 lAdgQO,hash,Cancel,取消,取消,官方,
 lC/C77,hash,Are you sure you want to delete this downloaded item? This action cannot be undone,确定要删除这个已下载的项目吗？此操作无法撤销,确定要删除这个已下载的项目吗？此操作无法撤销,官方,
 lC7BuM,hash,Coming Up,即将播出,即将播出,官方,
@@ -2003,7 +2003,7 @@ ls9oP9,hash,Report Sent,报告已发送,举报已发送,语言包,按本仓库�
 lyQ0rD,hash,Download Actions,下载操作,下载操作,官方,
 lyZEOa,hash,Don’t exclude any ratings.,不排除任何分级。,不排除任何分级。,官方,
 lyckId,hash,"Keep up with what people are watching, rating, reviewing, and discussing on Plex.",随时了解大家在 Plex 上观看、评分、评价和讨论的内容。,随时了解大家在 Plex 上观看、评分、评价和讨论的内容。,官方,
-lzo7cN,hash,Manage Library Access,管理媒体库访问权限,管理资料库访问权限,语言包,按本仓库术语表替换官方译法
+lzo7cN,hash,Manage Library Access,管理媒体库访问权限,管理媒体库访问权限,语言包,按本仓库术语表替换官方译法；术语统一
 m4H9hB,hash,"{count, plural, one {# play} other {# plays}}","{count, plural, other {# 次播放}}","{count, plural, other {# 次播放}}",官方,
 m6aAf0,hash,Failed To Add To Watchlist,添加到待看清单失败,添加到待看清单失败,官方,
 mBUS03,hash,CPU,CPU,CPU,官方,
@@ -2062,14 +2062,14 @@ nvk8SA,hash,Delete,删除,删除,官方,
 nxVVUB,hash,Shared With You,与你共享,分享给你,语言包,按本仓库术语表替换官方译法；中文习惯修正
 nyxxHV,hash,Storage Location,存储位置,存储位置,官方,
 nzUrYp,hash,TV Shows,剧集,电视节目,语言包,按本仓库术语表替换官方译法
-nzs5pq,hash,All Libraries,所有媒体库,所有资料库,语言包,按本仓库术语表替换官方译法
+nzs5pq,hash,All Libraries,所有媒体库,所有媒体库,语言包,按本仓库术语表替换官方译法；术语统一
 o0GTay,hash,Hide Clock,隐藏时钟,隐藏时钟,官方,
 o0j8P5,hash,Play All,全部播放,播放全部,语言包,按本仓库术语表替换官方译法
 o0lMW6,hash,Stuttering or Freezing,卡顿或冻结,卡顿或卡死,语言包,中文习惯修正
 o0xu28,hash,Failed to load people. Check your connection and try again.,无法加载用户。请检查网络连接后重试。,无法加载用户。请检查网络连接后重试。,官方,
 o2SKcq,hash,On Unwatched TV Shows,未观看的剧集,未观看的剧集,官方,
 o57Vkv,hash,Video Playback,视频播放,视频播放,官方,
-o7fojG,hash,Library Invitations Received,收到的媒体库邀请,收到资料库邀请,语言包,按本仓库术语表替换官方译法
+o7fojG,hash,Library Invitations Received,收到的媒体库邀请,收到媒体库邀请,语言包,按本仓库术语表替换官方译法；术语统一
 o7uSzy,hash,Now Playing,正在播放,正在播放,官方,
 oClq21,hash,Wi-Fi Only,仅限 Wi-Fi,仅限 Wi-Fi,官方,
 oDWDgZ,hash,Shows,剧集,电视节目,语言包,按本仓库术语表替换官方译法
@@ -2136,10 +2136,10 @@ pr/wuw,hash,Override Embedded Subtitle Styles,覆盖内嵌字幕样式,覆盖内
 psM+bW,hash,Continue,继续,继续,官方,
 ptdQwj,hash,Moonlight,月光,月光,官方,
 px8zvO,hash,30 seconds,30 秒,30 秒,官方,
-pxfTpH,hash,An error occurred while deleting this account.,删除此账户时出错。,删除此账户时出错。,官方,
+pxfTpH,hash,An error occurred while deleting this account.,删除此账户时出错。,删除此账号时出错。,语言包,术语统一
 pyf+2W,hash,Size,大小,大小,官方,
 pzpdyk,hash,More messages,更多消息,更多消息,官方,
-q+PvJS,hash,Account deleted successfully.,账户已成功删除。,账户已成功删除。,官方,
+q+PvJS,hash,Account deleted successfully.,账户已成功删除。,账号已成功删除。,语言包,术语统一
 q+fn7j,hash,Other,其他,其他,官方,
 q1DugB,hash,Account,账号,账号,官方,
 q3Y2+t,hash,Play Queue,播放队列,播放队列,官方,
@@ -2217,7 +2217,7 @@ sICN4L,hash,Skip,跳过,跳过,官方,
 sOZr54,hash,More Actions,更多操作,更多,语言包,按本仓库术语表替换官方译法
 sPDRdQ,hash,Incorrect. Try Again.,错误。请重试。,不正确，请重试。,语言包,中文习惯修正
 sSUbUH,hash,Pick from the web,从网络选择,从网络选择,官方,
-sW0SSO,hash,Are you sure you want to remove {username} from your Plex home?{break}{break}Their Plex account will not be deleted.,确定要将 {username} 从你的 Plex Home 中移除吗？{break}{break}对方的 Plex 账户不会被删除。,确定要将 {username} 从你的 Plex 家庭中移除吗？{break}{break}对方的 Plex 账户不会被删除。,语言包,中文习惯修正
+sW0SSO,hash,Are you sure you want to remove {username} from your Plex home?{break}{break}Their Plex account will not be deleted.,确定要将 {username} 从你的 Plex Home 中移除吗？{break}{break}对方的 Plex 账户不会被删除。,确定要将 {username} 从你的 Plex 家庭中移除吗？{break}{break}对方的 Plex 账号不会被删除。,语言包,中文习惯修正；术语统一
 sXoXsa,hash,Playback Error,播放错误,播放错误,官方,
 sYu5sb,hash,None available,无可用项,无可用项,官方,
 scHXyq,hash,Refreshing Media Subscription,正在刷新媒体订阅,正在刷新媒体订阅,官方,
@@ -2230,13 +2230,13 @@ skiumJ,hash,Unknown,未知,未知,官方,
 slSMO2,hash,Now Playing,正在播放,正在播放,官方,
 snG1OI,hash,Just Watched,刚刚观看,刚刚观看,官方,
 srVT4y,hash,Seek Forward by {seconds} seconds,快进 {seconds} 秒,快进 {seconds} 秒,官方,
-t2Kyxg,hash,Create managed accounts within your Plex home. These are often used by parents to create an account for their children.,在你的 Plex Home 中创建受管账户。家长通常会用它为孩子创建账户。,在你的 Plex 家庭中创建受管账户。家长通常会用它为孩子创建账户。,语言包,中文习惯修正
+t2Kyxg,hash,Create managed accounts within your Plex home. These are often used by parents to create an account for their children.,在你的 Plex Home 中创建受管账户。家长通常会用它为孩子创建账户。,在你的 Plex 家庭中创建托管账号。家长通常会用它为孩子创建账号。,语言包,中文习惯修正；术语统一
 t4U1Wk,hash,"{seconds, plural, one {Up Next in # second} other {Up Next in # seconds}}","{seconds, plural, other {# 秒后播放下一个}}","{seconds, plural, other {# 秒后播放下一个}}",官方,
 t57egE,hash,Off,关闭,关,语言包,按本仓库术语表替换官方译法
 tA1pd/,hash,Unable to download from media server.,无法从媒体服务器下载。,无法从媒体服务器下载。,官方,
 tCt/0B,hash,An error occurred while performing this action.,执行此操作时出错。,执行此操作时出错。,官方,
 tGaTM6,hash,Blended Light Gray,混合浅灰色,混合浅灰色,官方,
-tGlz3x,hash,"Before proceeding, please note:{break}{break} - If you simply wish to change your username, email address, or password, you can do so on your account profile.{break}{break} - If you are encountering an error with an app, connection problems, or similar, deleting your account will not resolve things. Instead, visit our support site or forums.{break}{break}Once the account is deleted, you will not be able to use the same username or email address for a month.{break}{break}If you proceed, this will permanently delete your account and all its data. Any active Plex subscriptions that are billed through us will be cancelled. Any subscriptions billed through the App Store will not be cancelled, and must be cancelled through the App Store if required. Refunds are not available for deleted accounts.",继续之前，请注意：{break}{break} - 如果你只是想更改用户名、电子邮件地址或密码，可以在账户个人资料中进行。{break}{break} - 如果你在使用应用时遇到错误、连接问题或类似情况，删除账户并不能解决问题。请访问我们的支持网站或论坛。{break}{break}账户一旦删除，一个月内你将无法再使用相同的用户名或电子邮件地址。{break}{break}如果继续，你的账户及其所有数据将被永久删除。通过我们计费的所有有效 Plex 订阅都将被取消。通过 App Store 计费的订阅不会被取消，如有需要，必须通过 App Store 取消。已删除的账户不可退款。,继续之前，请注意：{break}{break} - 如果你只是想更改用户名、电子邮件地址或密码，可以在账户资料里修改。{break}{break} - 如果你在使用应用时遇到错误、连接问题或类似情况，删除账户并不能解决问题。请访问我们的支持网站或论坛。{break}{break}账户一旦删除，一个月内你将无法再使用相同的用户名或电子邮件地址。{break}{break}如果继续，你的账户及其所有数据将被永久删除。通过我们计费的所有有效 Plex 订阅都将被取消。通过 App Store 计费的订阅不会被取消，如有需要，必须通过 App Store 取消。已删除的账户不可退款。,语言包,中文习惯修正
+tGlz3x,hash,"Before proceeding, please note:{break}{break} - If you simply wish to change your username, email address, or password, you can do so on your account profile.{break}{break} - If you are encountering an error with an app, connection problems, or similar, deleting your account will not resolve things. Instead, visit our support site or forums.{break}{break}Once the account is deleted, you will not be able to use the same username or email address for a month.{break}{break}If you proceed, this will permanently delete your account and all its data. Any active Plex subscriptions that are billed through us will be cancelled. Any subscriptions billed through the App Store will not be cancelled, and must be cancelled through the App Store if required. Refunds are not available for deleted accounts.",继续之前，请注意：{break}{break} - 如果你只是想更改用户名、电子邮件地址或密码，可以在账户个人资料中进行。{break}{break} - 如果你在使用应用时遇到错误、连接问题或类似情况，删除账户并不能解决问题。请访问我们的支持网站或论坛。{break}{break}账户一旦删除，一个月内你将无法再使用相同的用户名或电子邮件地址。{break}{break}如果继续，你的账户及其所有数据将被永久删除。通过我们计费的所有有效 Plex 订阅都将被取消。通过 App Store 计费的订阅不会被取消，如有需要，必须通过 App Store 取消。已删除的账户不可退款。,继续之前，请注意：{break}{break} - 如果你只是想更改用户名、电子邮件地址或密码，可以在账号资料里修改。{break}{break} - 如果你在使用应用时遇到错误、连接问题或类似情况，删除账号并不能解决问题。请访问我们的支持网站或论坛。{break}{break}账号一旦删除，一个月内你将无法再使用相同的用户名或电子邮件地址。{break}{break}如果继续，你的账号及其所有数据将被永久删除。通过我们计费的所有有效 Plex 订阅都将被取消。通过 App Store 计费的订阅不会被取消，如有需要，必须通过 App Store 取消。已删除的账号不可退款。,语言包,中文习惯修正；术语统一
 tGtuzK,hash,Now playing {title},正在播放 {title},正在播放 {title},官方,
 tNn8/N,hash,OK,好的,好的,官方,
 tO8kUA,hash,Update,更新,更新,官方,
@@ -2258,7 +2258,7 @@ tqPMUn,hash,Explore Pro Week,探索 Pro Week,探索 Pro Week,官方,
 tqjM06,hash,Bandwidth,带宽,带宽,官方,
 tsHeYX,hash,"Change posters, backgrounds, title art, and more without getting up.",无需起身，即可更换海报、背景、标题图等。,无需起身，即可更换海报、背景、标题图等。,官方,
 tv+tEH,hash,Sync Watch State and Ratings,同步观看状态和评分,同步观看状态和评分,官方,
-twBsfn,hash,(英文缺失),此账户无法使用“一起观看”。,此账户无法使用“一起观看”。,官方,
+twBsfn,hash,(英文缺失),此账户无法使用“一起观看”。,此账号无法使用“一起观看”。,语言包,术语统一
 u0E+1N,hash,Search input,搜索输入框,搜索输入框,官方,
 u0bZxB,hash,Collection,合集,合集,官方,
 u0xqL8,hash,Are you sure you want to retry all the downloads in this section?,确定要重试此部分中的所有下载吗？,确定要重试此部分中的所有下载吗？,官方,
@@ -2271,7 +2271,7 @@ u9A+/F,hash,Allow access to Live TV,允许访问电视直播,允许访问直播�
 uAZypW,hash,Terms of Service,服务条款,服务条款,官方,
 uBY9op,hash,Done,完成,完成,官方,
 uNb0br,hash,Delete,删除,删除,官方,
-uPMOXj,hash,Libraries,媒体库,资料库,语言包,按本仓库术语表替换官方译法
+uPMOXj,hash,Libraries,媒体库,媒体库,语言包,按本仓库术语表替换官方译法；术语统一
 uPQQ0A,hash,Problem and crash reports include a few seconds of the video you were watching. Off by default.,问题和崩溃报告会包含你所观看视频的几秒钟片段。默认关闭。,问题和崩溃报告会包含你正在观看视频的几秒片段。默认关闭。,语言包,中文习惯修正
 uQfD9h,hash,Quality,画质,质量,语言包,按本仓库术语表替换官方译法
 uT3Bze,hash,Disabled,已停用,已禁用,语言包,按本仓库术语表替换官方译法
@@ -2436,5 +2436,5 @@ zoEFcV,hash,"{count, plural, one {Invite # Friend} other {Invite # Friends}}","{
 zq4ZXo,hash,Lyrics,歌词,歌词,官方,
 zqx4fz,hash,Seekbar,进度条,进度条,官方,
 ztNAz+,hash,↑↓ to navigate,↑↓ 导航,↑↓ 导航,官方,
-zzI+G9,hash,An account with this name is already part of your home.,已有同名账户加入了你的家庭。,你的 Plex 家庭中已有同名账户。,语言包,中文习惯修正
+zzI+G9,hash,An account with this name is already part of your home.,已有同名账户加入了你的家庭。,你的 Plex 家庭中已有同名账号。,语言包,中文习惯修正；术语统一
 zzVOmP,hash,Activity Sharing settings,动态分享设置,动态分享设置,官方,
