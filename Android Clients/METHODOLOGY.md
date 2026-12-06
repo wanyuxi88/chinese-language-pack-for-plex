@@ -107,7 +107,8 @@ Hermes 的字符串池是扁平的，**任意子串都可能被复用**。例如
 | Track | 曲目 | 音轨（指音乐时） |
 | Audio Track | 音轨 | 音轨（与 Track 区分靠语境） |
 | Stream | 串流 / 流 | 流媒体 |
-| Loudness | 响度 | 音量 |
+| Loudness（设置开关、界面标签） | 音量 | 响度（声学术语，日常口语不说） |
+| Loudness（LUFS / LU / LRA 读数） | 响度 | — |
 | Album Gain | 专辑增益 | — |
 | Sample Rate | 采样率 | — |
 | Channels | 声道数 | — |

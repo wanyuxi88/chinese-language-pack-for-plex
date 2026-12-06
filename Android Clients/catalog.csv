@@ -261,7 +261,7 @@
 5Lillh,hash,No libraries available.,没有可用的媒体库。,没有可用的媒体库。,官方,
 5MiRAA,hash,UltraBlur,,UltraBlur,补译,保留原文：品牌名 / 单位串
 5N2wNa,hash,"{rating, plural, one {# Star Rating} other {# Star Rating}}","{rating, plural, other {# 星评级}}","{rating, plural, other {# 星评级}}",官方,
-5Rt0ol,hash,Loudness Leveling,响度均衡,响度均衡,官方,
+5Rt0ol,hash,Loudness Leveling,响度均衡,音量均衡,语言包,响度→音量（口语化）
 5Txr/2,hash,Movies,电影,电影,官方,
 5V2D+4,hash,Automatic,自动,自动,官方,
 5X2pyf,hash,Create Collection,创建合集,创建合集,官方,
@@ -529,7 +529,7 @@ BuRC/9,hash,Stop Syncing,停止同步,停止同步,官方,
 Buy on Plex identity accessibility label,semantic,Buy on Plex,在 Plex 上购买,在 Plex 上购买,官方,
 Buy on Plex identity label,semantic,Buy,购买,购买,官方,
 Bvc/gn,hash,"Blend tracks that do not belong together, like a shuffle or a playlist, using how loud each track starts and ends. Albums stay gapless.",根据每首曲目开始和结束时的响度，混合不属于同一组的曲目，例如随机播放或播放列表中的曲目。专辑仍保持无缝播放。,根据每首开始和结束时的响度，把本不相关的曲目混合在一起，例如随机播放或播放列表中的曲目。专辑仍保持无缝播放。,语言包,中文习惯修正
-BwQ3lW,hash,Loudness Waveform,响度波形,响度波形,官方,
+BwQ3lW,hash,Loudness Waveform,响度波形,音量波形,语言包,响度→音量（口语化）
 Byl3qY,hash,Create a watchlist to keep track of everything you want to watch.,创建待看清单，记录你想观看的所有内容。,创建待看清单，记录你想观看的所有内容。,官方,
 C/Fi1T,hash,Passout Protection,睡着保护,睡眠保护,本包,术语统一：与「睡眠定时」保持一致
 C1NE0K,hash,Boost Dialog,增强对白,对白增强,官方,名词化标签（原「增强对白」）
@@ -689,7 +689,7 @@ Empty playlist subtitle,semantic,There are no items in this playlist,此播放�
 EnhN25,hash,Manage Account,管理账户,管理账号,语言包,术语统一
 EodamW,hash,"Are you sure you want to remove {username} from your Plex home?{break}{break}Their Plex account will not be deleted, and they keep access to the {count, plural, one {library} other {libraries}} you share with them. You can change that in Library Access.","确定要将 {username} 从你的 Plex Home 中移除吗？{break}{break}对方的 Plex 账户不会被删除，仍可访问你与其共享的{count, plural, other {媒体库}}。你可以在“媒体库访问权限”中更改。","确定要将 {username} 从你的 Plex 家庭中移除吗？{break}{break}对方的 Plex 账号不会被删除，仍可访问你与其共享的{count, plural, other {媒体库}}。你可以在“媒体库访问权限”中更改。",语言包,中文习惯修正；术语统一
 Eot1X9,hash,Medium Gray,中灰色,中灰色,官方,
-EpEY6G,hash,Show how loud the track is along the progress bar.,在进度条上显示曲目的响度。,在进度条上显示曲目的响度。,官方,
+EpEY6G,hash,Show how loud the track is along the progress bar.,在进度条上显示曲目的响度。,在进度条上显示音量的起伏。,语言包,响度→音量（口语化）
 Epi5CW,hash,Could not fetch products. Error code {errorCode},无法获取商品。错误代码：{errorCode},无法获取商品。错误代码：{errorCode},官方,
 Episode ancestry list subtitle,semantic,S{parentIndex} E{index} - {showTitle},S{parentIndex} E{index} - {showTitle},第 {parentIndex} 季 第 {index} 集 · {showTitle},格式修正,
 Episode ancestry list subtitle - skip parent,semantic,E{index} - {showTitle},E{index} - {showTitle},第 {index} 集 · {showTitle},格式修正,
@@ -1080,7 +1080,7 @@ OCMURx,hash,Subscribed,已订阅,已订阅,官方,
 OEWLLg,hash,"Your free trial ends on {date}. After that, your subscription renews automatically at {price}/{frequency, select, year{annually} other{monthly}} unless you cancel before then. You can change or cancel anytime.","您的免费试用将于 {date} 结束。之后，除非您在此之前取消，否则您的订阅将按 {price}/{frequency, select, year{年} other{月}}自动续订。您可以随时更改或取消。","你的免费试用将于 {date} 结束。之后，除非你在此之前取消，否则你的订阅将按 {price}/{frequency, select, year{年} other{月}}自动续订。你可以随时更改或取消。",语言包,中文习惯修正
 OFNO/O,hash,Done,完成,完成,官方,
 OIHL+j,hash,Bit Depth,位深度,位深度,官方,
-OLVrPL,hash,Normalize the loudness of the selected audio stream.,将所选音频流的响度标准化。,将所选音轨的响度标准化。,语言包,中文习惯修正
+OLVrPL,hash,Normalize the loudness of the selected audio stream.,将所选音频流的响度标准化。,将所选音轨的音量标准化。,语言包,中文习惯修正；响度→音量（口语化）
 OPbRHg,hash,Confirm,确认,确认,官方,
 OQZBfL,hash,60 seconds,60 秒,60 秒,官方,
 OUHgVt,hash,Sign In,登录,登录,官方,
@@ -2091,7 +2091,7 @@ obqReK,hash,Close,关闭,关闭,官方,
 oe62Ov,hash,Search Settings,搜索设置,搜索设置,官方,
 oiFyPL,hash,Explore lists from the Plex community and discover something new.,浏览 Plex 社区的片单，发现新惊喜。,浏览 Plex 社区的片单，发现新惊喜。,官方,
 okStkF,hash,The app closed while playing {title}. Send a report?,播放 {title} 时应用意外关闭。要发送报告吗？,播放 {title} 时应用意外关闭。要发送报告吗？,官方,
-olOFCF,hash,Normalize Loudness,标准化响度,响度标准化,官方,名词化标签（原「标准化响度」）
+olOFCF,hash,Normalize Loudness,标准化响度,音量标准化,语言包,名词化标签（原「标准化响度」）；响度→音量（口语化）
 olRKXL,hash,Back from {title},从 {title} 返回,从 {title} 返回,官方,
 olthdL,hash,"Find movies, shows, and cast",查找电影、剧集和演员,查找电影、剧集和演员,官方,
 omGWOX,hash,{count} Downloaded,已下载 {count} 项,已下载 {count} 项,官方,
